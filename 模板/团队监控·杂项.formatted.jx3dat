@@ -25,9 +25,12 @@ return {
 		},
 	},
 	CHAT = {
+		[-21] = {
+			{[20]={bCenterAlarm=true},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="麦克风·按键发言"},
+		},
 		[-7] = {
 			{bReg=true,col={255,255,100},szContent="^%[(.-)%]：(%d+)/(1?%d%d)\n",tCountdown={{key="成就进度",nClass=20,nFrame=2,nIcon=15678,nTime=5.5,szName="{$1}·{$2}/{$3}"}}},
-			{[20]={bCenterAlarm=true},bSearch=true,szContent="已切换到“摁键发言”模式，",szNote="麦克风·摁键发言",tCountdown={{key="麦克风",nClass=20,nFrame=2,nIcon=13308,nTime=2,szName="麦克风·摁键发言"}}},
+			{[20]={bCenterAlarm=true},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="麦克风·按键发言"},
 			{szContent="对方不在线。\n",tCountdown={{key="社交",nClass=20,nFrame=6,nIcon=2116,nTime=5,szName="对方不在线"}}},
 			{szContent="关闭阵营模式失败。\n",tCountdown={{key="阵营模式",nClass=20,nFrame=4,nIcon=3536,nRefresh=600,nTime=2,szName="阵营模式·关闭失败"}}},
 			{szContent="你成功关闭了阵营模式。\n",tCountdown={{key="阵营模式",nClass=20,nIcon=3536,nTime=0,szName="阵营模式"}}},
@@ -39,7 +42,7 @@ return {
 		},
 		[-2] = {
 			{szContent="你无法携带更多的任务奖励道具\n",tCountdown={{key="道具上限",nClass=20,nFrame=0,nIcon=13,nRefresh=600,nTime=10,szName="无法携带更多任务奖励"}}},
-			{[20]={bCenterAlarm=true},bSearch=true,szContent="已切换到“摁键发言”模式，",szNote="麦克风·摁键发言",tCountdown={{key="麦克风",nClass=20,nFrame=2,nIcon=13308,nTime=2,szName="麦克风·摁键发言"}}},
+			{[20]={bCenterAlarm=true},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="麦克风·按键发言"},
 			{szContent="对方不在线。\n",tCountdown={{key="社交",nClass=20,nFrame=6,nIcon=2116,nTime=5,szName="对方不在线"}}},
 		},
 		[-1] = {
@@ -114,7 +117,7 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1794897633,
+		nTimeStamp = 1796226849,
 		szAuthor = "荷花鲤",
 		szCustomVoicePacketUUID = "5b59a5b3-cc6f-4234-ac68-48518f64c3d6",
 		szEdition = "zhcn_hd",

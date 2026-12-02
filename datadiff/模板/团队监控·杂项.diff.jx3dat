@@ -1,14 +1,38 @@
 return {
 	CHAT = {
-		[803] = {
-			{LH={szChanged="ADD"},szContent="你无法携带更多的任务奖励道具\n",szNote="ADD·",tCountdown={{key="道具上限",nClass=20,nFrame=0,nIcon=13,nRefresh=600,nTime=10,szName="无法携带更多任务奖励"}}},
+		[-21] = {
+			{[20]={bCenterAlarm=true},LH={szChanged="ADD"},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="ADD·麦克风·按键发言"},
+		},
+		[-7] = {
+			{[20]={bCenterAlarm=true},LH={szChanged="REMOVE"},bSearch=true,szContent="已切换到“摁键发言”模式，",szNote="REMOVE·麦克风·摁键发言",tCountdown={{key="麦克风",nClass=20,nFrame=2,nIcon=13308,nTime=2,szName="麦克风·摁键发言"}}},
+			{[20]={bCenterAlarm=true},LH={szChanged="ADD"},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="ADD·麦克风·按键发言"},
+		},
+		[-2] = {
+			{[20]={bCenterAlarm=true},LH={szChanged="REMOVE"},bSearch=true,szContent="已切换到“摁键发言”模式，",szNote="REMOVE·麦克风·摁键发言",tCountdown={{key="麦克风",nClass=20,nFrame=2,nIcon=13308,nTime=2,szName="麦克风·摁键发言"}}},
+			{[20]={bCenterAlarm=true},LH={szChanged="ADD"},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="ADD·麦克风·按键发言"},
 		},
 	},
 },{
 	ADD = {
 		CHAT = {
-			[803] = {
-				{LH={szChanged="ADD"},szContent="你无法携带更多的任务奖励道具\n",szNote="ADD·",tCountdown={{key="道具上限",nClass=20,nFrame=0,nIcon=13,nRefresh=600,nTime=10,szName="无法携带更多任务奖励"}}},
+			[-21] = {
+				{[20]={bCenterAlarm=true},LH={szChanged="ADD"},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="ADD·麦克风·按键发言"},
+			},
+			[-7] = {
+				{[20]={bCenterAlarm=true},LH={szChanged="ADD"},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="ADD·麦克风·按键发言"},
+			},
+			[-2] = {
+				{[20]={bCenterAlarm=true},LH={szChanged="ADD"},bSearch=true,szContent="已切换到“按键发言”模式，",szNote="ADD·麦克风·按键发言"},
+			},
+		},
+	},
+	REMOVE = {
+		CHAT = {
+			[-7] = {
+				{[20]={bCenterAlarm=true},LH={szChanged="REMOVE"},bSearch=true,szContent="已切换到“摁键发言”模式，",szNote="REMOVE·麦克风·摁键发言",tCountdown={{key="麦克风",nClass=20,nFrame=2,nIcon=13308,nTime=2,szName="麦克风·摁键发言"}}},
+			},
+			[-2] = {
+				{[20]={bCenterAlarm=true},LH={szChanged="REMOVE"},bSearch=true,szContent="已切换到“摁键发言”模式，",szNote="REMOVE·麦克风·摁键发言",tCountdown={{key="麦克风",nClass=20,nFrame=2,nIcon=13308,nTime=2,szName="麦克风·摁键发言"}}},
 			},
 		},
 	},
