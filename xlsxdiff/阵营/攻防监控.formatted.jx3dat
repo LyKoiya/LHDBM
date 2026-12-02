@@ -945,6 +945,7 @@ return {
 			{[14]={bCenterAlarm=true},col={255,100,100},szContent="罢了，青山不改，绿水长流，后会有期！",szNote="恶人·陶国栋·栖霞幻境·败退",szTarget="陶国栋",tCountdown={{key="屹立不倒",nClass=14,nIcon=13,nRefresh=20,nTime=-1,szName="屹立不倒"},{key="王遗风·陶国栋·减伤",nClass=14,nIcon=13,nTime=-2,szName="王遗风·陶国栋·减伤"},{key="谢渊·郑鸥·减伤",nClass=14,nIcon=13,nTime=-2,szName="谢渊·郑鸥·减伤"},{key="王遗风·陶国栋·减伤",nClass=14,nFrame=3,nIcon=18830,nRefresh=5,nTime=10,szName="恶人·陶国栋·退场·易伤30%"},{key="谢渊·郑鸥·减伤",nClass=14,nFrame=7,nIcon=3444,nRefresh=5,nTime="300,郑鸥·栖霞幻境·减伤3层;600,郑鸥·栖霞幻境·减伤2层;900,郑鸥·栖霞幻境·减伤1层;910,郑鸥·栖霞幻境·减伤消失",szName="谢渊·郑鸥·减伤"}}},
 			{[14]={bCenterAlarm=true},col={255,100,100},szContent="罢了，青山不改，绿水长流，后会有期！",szNote="恶人·吕沛杰·七星岩·败退",szTarget="吕沛杰",tCountdown={{key="屹立不倒",nClass=14,nIcon=13,nRefresh=20,nTime=-1,szName="屹立不倒"},{key="王遗风·吕沛杰·减伤",nClass=14,nIcon=13,nTime=-2,szName="王遗风·吕沛杰·减伤"},{key="谢渊·陶杰·减伤",nClass=14,nIcon=13,nTime=-2,szName="谢渊·陶杰·减伤"},{key="王遗风·吕沛杰·减伤",nClass=14,nFrame=3,nIcon=18830,nRefresh=5,nTime=10,szName="恶人·吕沛杰·退场·易伤30%"},{key="谢渊·陶杰·减伤",nClass=14,nFrame=7,nIcon=3444,nRefresh=5,nTime="300,陶杰·七星岩·减伤3层;600,陶杰·七星岩·减伤2层;900,陶杰·七星岩·减伤1层;910,陶杰·七星岩·减伤消失",szName="谢渊·陶杰·减伤"}}},
 			{[14]={bCenterAlarm=true},col={255,100,100},szContent="罢了，青山不改，绿水长流，后会有期！",szNote="恶人·顾延恶·烟雨居舍·败退",szTarget="顾延恶",tCountdown={{key="屹立不倒",nClass=14,nIcon=13,nRefresh=20,nTime=-1,szName="屹立不倒"},{key="王遗风·顾延恶·减伤",nClass=14,nIcon=13,nTime=-2,szName="王遗风·顾延恶·减伤"},{key="谢渊·谢烟客·减伤",nClass=14,nIcon=13,nTime=-2,szName="谢渊·谢烟客·减伤"},{key="王遗风·顾延恶·减伤",nClass=14,nFrame=3,nIcon=18830,nRefresh=5,nTime=10,szName="恶人·顾延恶·退场·易伤30%"},{key="谢渊·谢烟客·减伤",nClass=14,nFrame=7,nIcon=3444,nRefresh=5,nTime="300,谢烟客·烟雨居舍·减伤3层;600,谢烟客·烟雨居舍·减伤2层;900,谢烟客·烟雨居舍·减伤1层;910,谢烟客·烟雨居舍·减伤消失",szName="谢渊·谢烟客·减伤"}}},
+			{[14]={bCenterAlarm=true},col={255,100,100},szContent="目前浩气盟士气正盛，人满为患，你暂时不能加入。",szNote="浩气盟阵营·暂无法加入"},
 		},
 		[27] = {
 			{col={100,100,255},szContent="军情速递！浩气盟物资车已运达，车内装有大量物资，望侠士们前来拾取，切莫错过。",szNote="浩气盟·物资车·已运达",szTarget="%",tCountdown={{key="浩气·物资车·运达",nClass=14,nFrame=4,nIcon=10449,nRefresh=0,nTime="10,浩气盟·营地物资·刷新;300,浩气盟·营地物资·拾取剩余;305,浩气盟·营地物资·已消失",szName="浩气盟·营地物资·已刷新"}}},
@@ -976,6 +977,7 @@ return {
 			{[14]={bCenterAlarm=true},col={255,100,100},szContent="罢了，青山不改，绿水长流，后会有期！",szNote="恶人·陶国栋·白骨陵园·败退",szTarget="陶国栋",tCountdown={{key="屹立不倒",nClass=14,nIcon=13,nRefresh=20,nTime=-1,szName="屹立不倒"},{key="王遗风·陶国栋·减伤",nClass=14,nIcon=13,nTime=-2,szName="王遗风·陶国栋·减伤"},{key="谢渊·郑鸥·减伤",nClass=14,nIcon=13,nTime=-2,szName="谢渊·郑鸥·减伤"},{key="王遗风·陶国栋·减伤",nClass=14,nFrame=3,nIcon=18830,nRefresh=5,nTime=10,szName="恶人·陶国栋·退场·易伤30%"},{key="谢渊·郑鸥·减伤",nClass=14,nFrame=7,nIcon=3444,nRefresh=5,nTime="300,郑鸥·白骨陵园·减伤3层;600,郑鸥·白骨陵园·减伤2层;900,郑鸥·白骨陵园·减伤1层;910,郑鸥·白骨陵园·减伤消失",szName="谢渊·郑鸥·减伤"}}},
 			{[14]={bCenterAlarm=true},col={255,100,100},szContent="罢了，青山不改，绿水长流，后会有期！",szNote="恶人·吕沛杰·炎狱山·败退",szTarget="吕沛杰",tCountdown={{key="屹立不倒",nClass=14,nIcon=13,nRefresh=20,nTime=-1,szName="屹立不倒"},{key="王遗风·吕沛杰·减伤",nClass=14,nIcon=13,nTime=-2,szName="王遗风·吕沛杰·减伤"},{key="谢渊·陶杰·减伤",nClass=14,nIcon=13,nTime=-2,szName="谢渊·陶杰·减伤"},{key="王遗风·吕沛杰·减伤",nClass=14,nFrame=3,nIcon=18830,nRefresh=5,nTime=10,szName="恶人·吕沛杰·退场·易伤30%"},{key="谢渊·陶杰·减伤",nClass=14,nFrame=7,nIcon=3444,nRefresh=5,nTime="300,陶杰·炎狱山·减伤3层;600,陶杰·炎狱山·减伤2层;900,陶杰·炎狱山·减伤1层;910,陶杰·炎狱山·减伤消失",szName="谢渊·陶杰·减伤"}}},
 			{[14]={bCenterAlarm=true},col={255,100,100},szContent="罢了，青山不改，绿水长流，后会有期！",szNote="恶人·顾延恶·平安客栈·败退",szTarget="顾延恶",tCountdown={{key="屹立不倒",nClass=14,nIcon=13,nRefresh=20,nTime=-1,szName="屹立不倒"},{key="王遗风·顾延恶·减伤",nClass=14,nIcon=13,nTime=-2,szName="王遗风·顾延恶·减伤"},{key="谢渊·谢烟客·减伤",nClass=14,nIcon=13,nTime=-2,szName="谢渊·谢烟客·减伤"},{key="王遗风·顾延恶·减伤",nClass=14,nFrame=3,nIcon=18830,nRefresh=5,nTime=10,szName="恶人·顾延恶·退场·易伤30%"},{key="谢渊·谢烟客·减伤",nClass=14,nFrame=7,nIcon=3444,nRefresh=5,nTime="300,谢烟客·平安客栈·减伤3层;600,谢烟客·平安客栈·减伤2层;900,谢烟客·平安客栈·减伤1层;910,谢烟客·平安客栈·减伤消失",szName="谢渊·谢烟客·减伤"}}},
+			{[14]={bCenterAlarm=true},col={255,100,100},szContent="目前恶人谷士气正盛，人满为患，你暂时不能加入。",szNote="恶人谷阵营·暂无法加入"},
 		},
 		[30] = {
 			{[14]={bCenterAlarm=true},col={255,100,100},szContent="增援已至凛风堡，速速进攻！",szNote="恶人·兵符增援·凛风堡",szTarget="恶人谷督廷卫",tCountdown={{key="兵符·凛风堡",nClass=14,nFrame=8,nIcon=8478,nRefresh=1,nTime="10,恶人·兵符增援·凛风堡;300,恶人·凛风堡·兵符冷却;305,恶人·凛风堡·可用兵符",szName="恶人·兵符增援·凛风堡"}}},
@@ -1022,6 +1024,6 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1795424933,
+		nTimeStamp = 1796227668,
 	},
 }
