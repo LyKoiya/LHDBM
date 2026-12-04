@@ -20,7 +20,7 @@ return {
 			{col={255,255,100},szContent="正在拍卖龙骧驰竞活动专属稀有物品，内含最高移速坐骑及珍稀马饰，诸位侠士们切勿错过！！！\n",szNote="龙骧驰竞·拍卖掉落",tCountdown={{key="拍卖分红",nClass=20,nFrame=0,nIcon=13,nTime=30,szName="龙骧驰竞·拍卖掉落"}}},
 		},
 		[-1] = {
-			{col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="龙骧驰竞·排队开始",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}},
+			{[20]={bCenterAlarm=true},col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="龙骧驰竞·开始排队",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}},
 			{col={255,255,100},szContent="龙骧驰竞即将开始，为防弄虚作假者，即将对“龙泉府”地图进行清场操作，并在“21：10”开始排队，请勿在21：10前排队，将被视为无效，请侠士们提前做好准备。\n",tCountdown={{bHold=true,key="阵营活动",nClass=20,nFrame=-1,nIcon=1465,nTime=599.795,szName="龙骧驰竞·消失模式"}}},
 		},
 		[330] = {
@@ -52,7 +52,7 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1793694458,
+		nTimeStamp = 1796409718,
 		szAuthor = "荷花鲤",
 		szCustomVoicePacketUUID = "5b59a5b3-cc6f-4234-ac68-48518f64c3d6",
 		szEdition = "zhcn_hd",

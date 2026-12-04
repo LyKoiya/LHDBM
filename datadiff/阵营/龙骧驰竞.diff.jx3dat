@@ -1,0 +1,15 @@
+return {
+	CHAT = {
+		[-1] = {
+			{[20]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="龙骧驰竞·排队开始",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}}},col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="MODIFY·龙骧驰竞·开始排队",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}},
+		},
+	},
+},{
+	MODIFY = {
+		CHAT = {
+			[-1] = {
+				{[20]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="龙骧驰竞·排队开始",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}}},col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="MODIFY·龙骧驰竞·开始排队",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}},
+			},
+		},
+	},
+}
