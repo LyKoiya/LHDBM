@@ -1,16 +1,38 @@
 return {
+	DOODAD = {
+		[838] = {
+			{LH={szChanged="MODIFY",tOld={aFocus={{}},dwID=12178,szNote="车载物资箱"}},aFocus={{}},dwID=12178,szNote="MODIFY·物资堆·车载物资箱"},
+			{LH={szChanged="ADD"},dwID=12182,szNote="ADD·中立·巴水津引航旗"},
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=20,szDisplay="浩气·引航旗·圈内",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}},{nMaxDistance=0,szDisplay="浩气·引航旗",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}}},dwID=12183,szNote="ADD·浩气盟引航旗"},
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=20,szDisplay="恶人·引航旗·圈内",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}},{nMaxDistance=0,szDisplay="恶人·引航旗",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}}},dwID=12184,szNote="ADD·恶人谷引航旗"},
+		},
+	},
 	NPC = {
 		[838] = {
-			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=6,szDisplay="世界首领·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=141394,nFrame=47,szNote="索道接引·穆行川·世界首领→巴水津"}},aFocus={{nMaxDistance=6,szDisplay="世界首领·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=141394,nFrame=47,szNote="MODIFY·索道接引·穆行川·世界首领→巴水津"},
-			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=6,szDisplay="巴水津·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=141395,nFrame=47,szNote="索道接引·梁归渡·世界首领→巴水津"}},aFocus={{nMaxDistance=6,szDisplay="巴水津·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=141395,nFrame=47,szNote="MODIFY·索道接引·梁归渡·世界首领→巴水津"},
+			{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,szDisplay="浩气·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140235,nFrame=47,szNote="浩气·旗手·许镇川"}},aFocus={{nMaxDistance=0,szDisplay="浩气·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}},{nMaxDistance=30,szDisplay="浩气·引航",tLife={bEnable=true,nValue=99,szOperator="<"},tRelation={bAll=false,bAlly=true,bEnemy=false}},{nMaxDistance=6,szDisplay="浩气·许镇川·旗手",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140235,nFrame=47,szNote="MODIFY·浩气·旗手·许镇川"},
+			{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,szDisplay="恶人·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140236,nFrame=47,szNote="恶人·旗手·罗横江"}},aFocus={{nMaxDistance=0,szDisplay="恶人·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}},{nMaxDistance=30,szDisplay="恶人·引航",tLife={bEnable=true,nValue=99,szOperator="<"},tRelation={bAll=false,bAlly=true,bEnemy=false}},{nMaxDistance=6,szDisplay="恶人·罗横江·旗手",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140236,nFrame=47,szNote="MODIFY·恶人·旗手·罗横江"},
 		},
 	},
 },{
+	ADD = {
+		DOODAD = {
+			[838] = {
+				{LH={szChanged="ADD"},dwID=12182,szNote="ADD·中立·巴水津引航旗"},
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=20,szDisplay="浩气·引航旗·圈内",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}},{nMaxDistance=0,szDisplay="浩气·引航旗",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}}},dwID=12183,szNote="ADD·浩气盟引航旗"},
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=20,szDisplay="恶人·引航旗·圈内",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}},{nMaxDistance=0,szDisplay="恶人·引航旗",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}}},dwID=12184,szNote="ADD·恶人谷引航旗"},
+			},
+		},
+	},
 	MODIFY = {
+		DOODAD = {
+			[838] = {
+				{LH={szChanged="MODIFY",tOld={aFocus={{}},dwID=12178,szNote="车载物资箱"}},aFocus={{}},dwID=12178,szNote="MODIFY·物资堆·车载物资箱"},
+			},
+		},
 		NPC = {
 			[838] = {
-				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=6,szDisplay="世界首领·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=141394,nFrame=47,szNote="索道接引·穆行川·世界首领→巴水津"}},aFocus={{nMaxDistance=6,szDisplay="世界首领·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=141394,nFrame=47,szNote="MODIFY·索道接引·穆行川·世界首领→巴水津"},
-				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=6,szDisplay="巴水津·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=141395,nFrame=47,szNote="索道接引·梁归渡·世界首领→巴水津"}},aFocus={{nMaxDistance=6,szDisplay="巴水津·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=141395,nFrame=47,szNote="MODIFY·索道接引·梁归渡·世界首领→巴水津"},
+				{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,szDisplay="浩气·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140235,nFrame=47,szNote="浩气·旗手·许镇川"}},aFocus={{nMaxDistance=0,szDisplay="浩气·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}},{nMaxDistance=30,szDisplay="浩气·引航",tLife={bEnable=true,nValue=99,szOperator="<"},tRelation={bAll=false,bAlly=true,bEnemy=false}},{nMaxDistance=6,szDisplay="浩气·许镇川·旗手",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140235,nFrame=47,szNote="MODIFY·浩气·旗手·许镇川"},
+				{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,szDisplay="恶人·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140236,nFrame=47,szNote="恶人·旗手·罗横江"}},aFocus={{nMaxDistance=0,szDisplay="恶人·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}},{nMaxDistance=30,szDisplay="恶人·引航",tLife={bEnable=true,nValue=99,szOperator="<"},tRelation={bAll=false,bAlly=true,bEnemy=false}},{nMaxDistance=6,szDisplay="恶人·罗横江·旗手",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140236,nFrame=47,szNote="MODIFY·恶人·旗手·罗横江"},
 			},
 		},
 	},

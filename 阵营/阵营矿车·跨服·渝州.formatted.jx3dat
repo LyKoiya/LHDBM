@@ -10,16 +10,19 @@ return {
 	},
 	DOODAD = {
 		[838] = {
-			{aFocus={{}},dwID=12178,szNote="车载物资箱"},
+			{aFocus={{}},dwID=12178,szNote="物资堆·车载物资箱"},
+			{dwID=12182,szNote="中立·巴水津引航旗"},
+			{aFocus={{nMaxDistance=20,szDisplay="浩气·引航旗·圈内",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}},{nMaxDistance=0,szDisplay="浩气·引航旗",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}}},dwID=12183,szNote="浩气盟引航旗"},
+			{aFocus={{nMaxDistance=20,szDisplay="恶人·引航旗·圈内",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}},{nMaxDistance=0,szDisplay="恶人·引航旗",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=true,bEnemy=false}}},dwID=12184,szNote="恶人谷引航旗"},
 		},
 	},
 	NPC = {
 		[838] = {
 			{aFocus={{}},dwID=139948,nFrame=52,szNote="恶人谷物资车",tCountdown={{key="通用·矿车",nClass=12,nIcon=13,nRefresh=10,nTime=-1,szName="通用·矿车"},{key="恶人·矿车",nClass=12,nFrame=7,nIcon=13,nTime=60,szName="浩气·劫车奖励"}}},
 			{aFocus={{}},dwID=139947,nFrame=52,szNote="浩气盟物资车",tCountdown={{key="通用·矿车",nClass=12,nIcon=13,nRefresh=10,nTime=-1,szName="通用·矿车"},{key="浩气·矿车",nClass=12,nFrame=3,nIcon=13,nTime=60,szName="恶人·劫车奖励"}}},
-			{aFocus={{nMaxDistance=0,szDisplay="浩气·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140235,nFrame=47,szNote="浩气·旗手·许镇川"},
 			{aFocus={{nMaxDistance=0,szDisplay="中立·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140237,nFrame=47,szNote="中立·旗手·严守渡"},
-			{aFocus={{nMaxDistance=0,szDisplay="恶人·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140236,nFrame=47,szNote="恶人·旗手·罗横江"},
+			{aFocus={{nMaxDistance=0,szDisplay="浩气·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}},{nMaxDistance=30,szDisplay="浩气·引航",tLife={bEnable=true,nValue=99,szOperator="<"},tRelation={bAll=false,bAlly=true,bEnemy=false}},{nMaxDistance=6,szDisplay="浩气·许镇川·旗手",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140235,nFrame=47,szNote="浩气·旗手·许镇川"},
+			{aFocus={{nMaxDistance=0,szDisplay="恶人·引航",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}},{nMaxDistance=30,szDisplay="恶人·引航",tLife={bEnable=true,nValue=99,szOperator="<"},tRelation={bAll=false,bAlly=true,bEnemy=false}},{nMaxDistance=6,szDisplay="恶人·罗横江·旗手",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=140236,nFrame=47,szNote="恶人·旗手·罗横江"},
 			{dwID=140360,nFrame=47,szNote="浩气·押运头领"},
 			{dwID=140361,nFrame=47,szNote="恶人·押运头领"},
 			{aFocus={{nMaxDistance=6,szDisplay="登楼·传送",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=141389,nFrame=47,szNote="登楼接引·侯起风"},
@@ -47,7 +50,7 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1795110007,
+		nTimeStamp = 1796552219,
 		szAuthor = "荷花鲤",
 		szCustomVoicePacketUUID = "5b59a5b3-cc6f-4234-ac68-48518f64c3d6",
 		szEdition = "zhcn_hd",
