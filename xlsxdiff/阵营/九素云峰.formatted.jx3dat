@@ -121,12 +121,14 @@ return {
 			{[14]={bCenterAlarm=true},bReg=true,szContent="^取消报名：【(.-)】已取消武林争霸赛【(.-)】场次的报名！！！请检查在线人数，抓紧时间再次报名！！！",szNote="[{$1}]·取消报名·《武林争霸赛·{$2}》",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=2,nIcon=13,nRefresh=0,nTime="30,取消报名·武林争霸赛·{$2};40,注意·重新报名·武林争霸赛",szName="取消报名·武林争霸赛·{$2}"}}},
 		},
 		[-2] = {
+			{[14]={bCenterAlarm=true},szContent="不是帮会正式的成员，需入帮满7天方可进入武林争霸赛！",szNote="武林争霸赛·非正式成员"},
 			{[14]={bCenterAlarm=true},bReg=true,szContent="^报名成功：【(.-)】已报名本届《(.-)》【(.-)】场次(.-)！！！",szNote="[{$1}]·{$4}报名·《{$2}·{$3}》",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=4,nIcon=13,nRefresh=2,nTime=30,szName="报名·{$2}·{$3}"}}},
 			{[14]={bCenterAlarm=true},bReg=true,szContent="^取消报名：【(.-)】已取消武林争霸赛【(.-)】场次的报名！！！请检查在线人数，抓紧时间再次报名！！！",szNote="[{$1}]·取消报名·《武林争霸赛·{$2}》",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=2,nIcon=13,nRefresh=0,nTime="30,取消报名·武林争霸赛·{$2};40,注意·重新报名·武林争霸赛",szName="取消报名·武林争霸赛·{$2}"}}},
 		},
 		[-1] = {
 			{szContent="[帮会总管]邵卿城：诸位兄弟，愿此行战无不胜，扬我帮威！",szNote="武林争霸赛·已经报名",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=6,nIcon=13,nRefresh=1,nTime=10,szName="武林争霸赛·已经报名"}}},
 			{szContent="【武林争霸赛】本届武林争霸赛正式已开启！风起云涌，一朝闻名天下知！已报名的帮会侠士，可前往各大主城或各门派，闻千瞬处对话进入参与对决！！！帮会帮主及核心成员优先进入，以免造成不便！！！",szNote="武林争霸赛·正式开启",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=6,nIcon=13,nRefresh=1,nTime=10,szName="武林争霸赛·正式开启"}}},
+			{[14]={bCenterAlarm=true},szContent="不是帮会正式的成员，需入帮满7天方可进入武林争霸赛！",szNote="武林争霸赛·非正式成员"},
 		},
 		[689] = {
 			{[14]={bCenterAlarm=true},szContent="敌方拾取麒麟珠",szNote="敌方·获得·麒麟珠",szTarget="%",tCountdown={{key="九渊麒麟",nClass=14,nFrame=0,nIcon=2673,nRefresh=0,nTime="5,敌方获得·麒麟珠·资源+500;240,敌方·麒麟佑·增益剩余;250,敌方·麒麟佑·增益消失;360,九渊麒麟·刷新剩余;365,九渊麒麟·已经刷新",szName="九渊麒麟·刷新剩余"}}},
@@ -139,6 +141,6 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1794423267,
+		nTimeStamp = 1797164726,
 	},
 }
