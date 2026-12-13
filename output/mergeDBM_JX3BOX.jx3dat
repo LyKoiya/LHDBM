@@ -2154,6 +2154,11 @@ return {
 		[6] = {
 			{dwID=24086,nLevel=1,nScrutinyType=1,tCountdown={{key="奇遇提示1",nClass=9,nFrame=7,nIcon=12371,nTime=0,szName="奇遇提示1"},{key="奇遇提示2",nClass=9,nFrame=7,nIcon=12371,nTime=0,szName="奇遇提示2"},{key="奇遇提示3",nClass=9,nFrame=7,nIcon=12371,nTime=300,szName="依次交互·绿螭骢·不羁·赤兔"}}},
 		},
+		[15] = {
+			{dwID=41114,nLevel=1,nScrutinyType=1},
+			{dwID=41082,nLevel=1,nScrutinyType=1},
+			{dwID=41083,nLevel=1,nScrutinyType=1},
+		},
 		[21] = {
 			{dwID=16878,nLevel=1,nScrutinyType=4,tCountdown={{key="招式提示1",nClass=8,nIcon=13,nTime=2,szName="横扫天地·推·退8尺"}}},
 			{dwID=16876,nLevel=1,nScrutinyType=4,tCountdown={{key="招式提示1",nClass=8,nIcon=13,nTime=2,szName="山崩地裂·减速·退10尺"}}},
@@ -5427,6 +5432,10 @@ return {
 			{dwID=13323,nLevel=1,nScrutinyType=1,tCountdown={{key="雪雪·旅行介绍1",nClass=1,nIcon=293,nTime=0,szName="雪雪·旅行介绍1"},{key="雪雪·旅行介绍2",nClass=1,nIcon=293,nTime=0,szName="雪雪·旅行介绍2"},{key="雪雪·旅行介绍1",nClass=2,nFrame=0,nIcon=13,nTime=0,szName="雪雪·旅行介绍1"},{key="雪雪·旅行介绍2",nClass=2,nFrame=0,nIcon=13,nTime=0,szName="雪雪·旅行介绍2"},{key="雪雪·旅行介绍1",nClass=1,nFrame=0,nIcon=13,nTime=10,szName="选项1·命途偏·逸"},{key="雪雪·旅行介绍2",nClass=1,nFrame=0,nIcon=13,nTime=10,szName="选项2·命途偏·尘"}}},
 			{bCheckLevel=true,dwID=13303,nLevel=3,nScrutinyType=1,tCountdown={{key="雪雪·旅行",nClass=2,nIcon=293,nTime=0,szName="雪雪·旅行"},{key="雪雪·旅行",nClass=1,nIcon=293,nTime=20,szName="旅行·金水镇·金水镇广场"},{key="雪雪·旅行介绍1",nClass=2,nIcon=293,nTime=20,szName="可以去广场戏台找·熊爷"},{key="雪雪·旅行介绍2",nClass=2,nIcon=293,nTime=20,szName="可以去渡口·刘理阳附近·看湖"}}},
 		},
+		[15] = {
+			{{bBuffList=true},col={255,255,0},dwID=13344,nIcon=2119,nLevel=1,nScrutinyType=1,szName="剧情"},
+			{{bBuffList=true},col={255,255,0},dwID=30970,nIcon=6960,nLevel=1,nScrutinyType=1,szName="签售"},
+		},
 		[16] = {
 			{{bBuffList=true},dwID=11963,nIcon=348,nLevel=1,nScrutinyType=1,szName="减速"},
 			{{bBuffList=true},dwID=12004,nLevel=1,nScrutinyType=1},
@@ -6204,6 +6213,7 @@ return {
 			{{bBuffList=true},col={255,255,0},dwID=9992,nIcon=8004,nLevel=1,nScrutinyType=1,szName="大跑商"},
 		},
 		[838] = {
+			{{bBuffList=true,bScreenHead=true,bTeamPanel=true},col={31,63,255},dwID=12002,nLevel=1,nScrutinyType=2},
 			{dwID=6704,nIcon=3556,nLevel=1,nScrutinyType=1,szName="战利品",tCountdown={{key="拍卖分红",nClass=1,nFrame=1,nIcon=3556,nRefresh=2,nTime=10,szName="世界首领·战利品·已拾取"}}},
 			{dwID=25895,nLevel=1,nScrutinyType=1,tCountdown={{key="拍卖分红",nClass=1,nFrame=0,nIcon=13547,nTime=20,szName="拍卖分红·已获得·未拾取"}}},
 			{dwID=25894,nLevel=1,nScrutinyType=1,tCountdown={{key="拍卖分红",nClass=1,nFrame=0,nIcon=13547,nTime=20,szName="拍卖分红·已获得·未拾取"}}},
@@ -6430,6 +6440,9 @@ return {
 			{[17]={bScreenHead=true},aFocus={{nMaxDistance=60,szDisplay="张老头的竹筐·归安志"}},col={0,255,255},dwID=6985},
 			{[17]={bCenterAlarm=true,bScreenHead=true},aFocus={{szDisplay="一本书·国士无双局下部·蟹士"}},col={0,255,255},dwID=5052,szName="一本书·蟹士"},
 			{aFocus={{szDisplay="陈旧的宝盒·三山四海"}},dwID=5245},
+		},
+		[15] = {
+			{aFocus={{nMaxDistance=20,szDisplay="签售·生花笔"}},dwID=11239,szName="签售座椅"},
 		},
 		[16] = {
 			{aFocus={{nMaxDistance=6,szDisplay="秋茶·重阳节"}},dwID=4822},
@@ -6951,6 +6964,7 @@ return {
 			{aFocus={{nMaxDistance=60}},dwID=8386},
 		},
 		[473] = {
+			{aFocus={{nMaxDistance=6,szDisplay="书籍·生花笔"}},dwID=11240,szName="书籍"},
 			{aFocus={{nMaxDistance=60,szDisplay="散落的日记·白月皎"}},dwID=8606},
 			{aFocus={{nMaxDistance=60,szDisplay="散落的日记·白月皎"}},dwID=8602},
 			{aFocus={{nMaxDistance=60,szDisplay="散落的画作·白月皎"}},dwID=8603},
@@ -7504,6 +7518,7 @@ return {
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=6,szDisplay="藏宝洞口"}},col={0,255,0},dwID=36921,nFrame=47},
 			{aFocus={{nMaxDistance=30,szDisplay="何缘·三山四海"}},dwID=43803,nFrame=47},
 			{aFocus={{nMaxDistance=60,szDisplay="好心的魂灵·赴九幽"}},dwID=126597,nFrame=67},
+			{aFocus={{nMaxDistance=30,szDisplay="机关小猪·生花笔"}},col={0,255,255},dwID=132686,nFrame=47},
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=20,szDisplay="小狗·故园风雨"}},col={0,255,255},dwID=57404,nFrame=50},
 			{aFocus={{szDisplay="白发老先生·平生心愿"}},dwID=55590,nFrame=47},
 			{aFocus={{nMaxDistance=60,szDisplay="茹儿·天涯无归"}},dwID=47966,nFrame=47},
@@ -7817,6 +7832,9 @@ return {
 			{aFocus={{nMaxDistance=10,szDisplay="白鹊·使用钥匙"}},dwID=126992,nFrame=47,szName="白鹊·天杀密钥"},
 			{aFocus={{nMaxDistance=60,tRelation={bAll=false,bAlly=false,bEnemy=true}}},dwID=137708,nFrame=57},
 			{[3]={bScreenHead=true},aFocus={{szDisplay="白萍·除邪惩恶"}},col={255,50,50},dwID=2460,nFrame=57},
+			{aFocus={{szDisplay="薛荣戎·生花笔"}},dwID=132803,nFrame=47},
+			{aFocus={{szDisplay="书馆主事·生花笔"}},dwID=132630,nFrame=47},
+			{aFocus={{szDisplay="薛荣戎·生花笔"}},dwID=132629,nFrame=47},
 			{aFocus={{nMaxDistance=40,szDisplay="申二·一念间"}},dwID=59327,nFrame=47},
 			{aFocus={{nMaxDistance=60,szDisplay="思兰·一念间"}},dwID=59325,nFrame=47},
 			{aFocus={{nMaxDistance=80,szDisplay="朝行·一念间"}},dwID=59323,nFrame=47},
@@ -9071,6 +9089,8 @@ return {
 			{aFocus={{}},dwID=50379,nFrame=47},
 			{aFocus={{}},dwID=50378,nFrame=47},
 			{aFocus={{}},dwID=50377,nFrame=47},
+			{aFocus={{nMaxDistance=60,szDisplay="元子敬·生花笔"}},dwID=132633,nFrame=47},
+			{aFocus={{nMaxDistance=30,szDisplay="桑来照·生花笔"}},dwID=132632,nFrame=47},
 			{aFocus={{nMaxDistance=90,szDisplay="石芊芊·儿女事"}},dwID=59054,nFrame=47},
 			{aFocus={{nMaxDistance=60,szDisplay="高跖·儿女事"}},dwID=59055,nFrame=47},
 			{aFocus={{nMaxDistance=60,szDisplay="崖牙·儿女事"}},dwID=47947,nFrame=47},
@@ -9684,6 +9704,7 @@ return {
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=60,szDisplay="泥鳅·一枝栖"}},col={0,255,255},dwID=99555,nFrame=47},
 		},
 		[473] = {
+			{aFocus={{szDisplay="薛荣戎·生花笔"}},dwID=132629,nFrame=47},
 			{aFocus={{nMaxDistance=30,tRelation={bAll=false,bAlly=false,bEnemy=true}}},dwID=102924,nFrame=47},
 		},
 		[475] = {
@@ -10869,6 +10890,7 @@ return {
 			{[14]={bCenterAlarm=true},szContent="当前已开战，请直接对话进入被宣战方帮会领地。",szNote="帮会宣战·领地·正式开始",tCountdown={{key="帮会宣战",nClass=14,nFrame=4,nIcon=13,nTime=5,szName="帮会宣战·领地·正式开启"}}},
 			{[14]={bCenterAlarm=true},bReg=true,szContent="^取消报名：【(.-)】已取消武林争霸赛【(.-)】场次的报名！！！请检查在线人数，抓紧时间再次报名！！！",szNote="[{$1}]·取消报名·《武林争霸赛·{$2}》",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=2,nIcon=13,nRefresh=0,nTime="30,取消报名·武林争霸赛·{$2};40,注意·重新报名·武林争霸赛",szName="取消报名·武林争霸赛·{$2}"}}},
 			{[14]={bCenterAlarm=true},bReg=true,szContent="^报名成功：【(.-)】已报名本届《(.-)》【(.-)】场次(.-)！！！",szNote="[{$1}]·{$4}报名·《{$2}·{$3}》",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=4,nIcon=13,nRefresh=2,nTime=30,szName="报名·{$2}·{$3}"}}},
+			{[14]={bCenterAlarm=true},szContent="不是帮会正式的成员，需入帮满7天方可进入武林争霸赛！",szNote="武林争霸赛·非正式成员"},
 			{col={100,100,255},szContent="分流活动已开启，大侠可以前往巴陵县接取阵营攻防前置任务",tCountdown={{key="分流活动",nClass=14,nFrame=7,nIcon=3536,nRefresh=1800,nTime=30,szName="巴陵·攻防前置分流"}}},
 			{col={255,100,100},szContent="分流活动已开启，大侠可以前往龙门荒漠接取阵营攻防前置任务",tCountdown={{key="分流活动",nClass=14,nFrame=3,nIcon=3536,nRefresh=1800,nTime=30,szName="龙门·攻防前置分流"}}},
 			{bReg=true,col={255,255,100},szContent="因(.-)交通阻塞，镖局临时开启【(.-)】秘境镖路，各位侠士可寻我直接进入秘境。",szTarget="秘境镖局接引人",tCountdown={{key="秘境镖路·{$1}",nClass=14,nFrame=5,nIcon=641,nRefresh=1800,nTime=10,szName="秘境镖路·{$1}·{$2}"}}},
@@ -10896,6 +10918,7 @@ return {
 			{szContent="你从花篮中拾取了一张小纸条。",tCountdown={{key="奇遇提示0",nClass=14,nFrame=0,nIcon=12371,nRefresh=0,nTime="5,恭喜触发·乱世舞姬;15,奇遇不封印·约20分钟完成;30,奖励舞蹈动作·上元舞·庆云;60,前往·扬州杂货区·李亚仙侍女;80,前往·扬州擂台区·李亚仙;100,攻击·城门后·狼牙匿踪者",szName="奇遇提示0"}}},
 			{szContent="侠士当前状态无法报名名剑大会，请稍后再试。",szTarget="%",tCountdown={{key="竞技活动",nClass=14,nFrame=2,nIcon=13,nTime=10,szName="名剑大会·报名失败·检查状态"}}},
 			{[14]={bCenterAlarm=true},bReg=true,col={255,50,255},szContent="(.-)【(.+)】帮会(.-)发起为期(%d+)小时的野外宣战，各位非中立成员",szNote="帮战·[{$2}]·{$4}小时",szTarget="%",tCountdown={{key="帮会宣战·野外",nClass=14,nFrame=8,nIcon=3750,nTime=20,szName="帮战·[{$2}]·{$4}小时"}}},
+			{[14]={bCenterAlarm=true},szContent="不是帮会正式的成员，需入帮满7天方可进入武林争霸赛！",szNote="武林争霸赛·非正式成员"},
 			{szContent="【武林争霸赛】本届武林争霸赛正式已开启！风起云涌，一朝闻名天下知！已报名的帮会侠士，可前往各大主城或各门派，闻千瞬处对话进入参与对决！！！帮会帮主及核心成员优先进入，以免造成不便！！！",szNote="武林争霸赛·正式开启",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=6,nIcon=13,nRefresh=1,nTime=10,szName="武林争霸赛·正式开启"}}},
 			{szContent="[帮会总管]邵卿城：诸位兄弟，愿此行战无不胜，扬我帮威！",szNote="武林争霸赛·已经报名",szTarget="%",tCountdown={{key="武林争霸赛",nClass=14,nFrame=6,nIcon=13,nRefresh=1,nTime=10,szName="武林争霸赛·已经报名"}}},
 			{[14]={bCenterAlarm=true},col={255,255,100},szContent="阵营排队即将开始，请侠士速速重新排队。",szNote="阵营排队·地图清空·重新排队"},
@@ -11072,6 +11095,9 @@ return {
 		},
 		[15] = {
 			{szContent="好你个小贼！偷我钱袋！",szTarget="无理的富豪",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=10,szName="切换·输出心法"}}},
+			{szContent="这都要感谢读者的支持。",szTarget="薛荣戎",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=20,szName="对话·薛荣戎·完成奇遇"}}},
+			{szContent="不好，书馆主事来了，在下还有要事，先行一步。",szTarget="薛荣戎",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话·书馆主事·神行·万花乱世"},{bHold=true,key="奇遇提示1",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="前往·浮曦渡·对话·薛荣戎"}}},
+			{szContent="书馆不是说我的话本卖得很好吗？怎么一个读者也没来？",szTarget="薛荣戎",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=30,szName="对话·薛荣戎·书馆主事"}}},
 			{szContent="宠物已成功添加。",tCountdown={{key="奇遇提示0",nClass=14,nFrame=0,nIcon=13,nTime=0,szName="奇遇提示0"},{key="奇遇提示1",nClass=14,nFrame=1,nIcon=13,nTime=0,szName="奇遇提示1"},{key="奇遇提示2",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示2"},{key="奇遇提示3",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示3"},{key="奇遇提示4",nClass=14,nFrame=1,nIcon=13,nTime=0,szName="奇遇提示4"},{key="奇遇提示5",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示5"},{key="奇遇提示6",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示6"},{key="奇遇提示7",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示7"},{key="奇遇提示8",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示8"},{key="奇遇提示9",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示9"}}},
 			{szContent="请在申二旁边使用。",tCountdown={{key="奇遇提示0",nClass=14,nFrame=0,nIcon=12373,nRefresh=0,nTime="120,5.两条支线·谨慎单选;150,6.支线完成·返回杨悦",szName="奇遇提示0"},{key="奇遇提示1",nClass=14,nFrame=1,nIcon=13,nTime=300,szName="谨慎·两条支线二选一·单选"},{key="奇遇提示2",nClass=14,nFrame=5,nIcon=123,nTime=300,szName="申二剜肉线·直接剜肉·杨悦"},{key="奇遇提示3",nClass=14,nFrame=6,nIcon=1239,nTime=300,szName="思兰药方线·多给六炉金龙丹"},{key="奇遇提示4",nClass=14,nFrame=6,nIcon=1369,nTime=300,szName="准备·金针·烟|金针·影"},{key="奇遇提示5",nClass=14,nFrame=6,nIcon=1368,nTime=300,szName="截元丹|逍遥散|佳·纳元丹"},{key="奇遇提示6",nClass=14,nFrame=7,nIcon=1338,nTime=300,szName="对话·思兰·返回·杨悦"},{key="奇遇提示7",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示7"},{key="奇遇提示8",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示8"},{key="奇遇提示9",nClass=14,nFrame=7,nIcon=13,nTime=0,szName="奇遇提示9"}}},
 			{szContent="忽然，水面上飘来了什么东西",tCountdown={{key="奇遇提示0",nClass=14,nFrame=0,nIcon=12373,nRefresh=0,nTime="5,恭喜触发·一念间·财财;15,奇遇不封印·约5分钟完成;30,1.对话杨悦;60,2.前往比武擂台·对话朝行;120,3.前往鹿奔原东·对话思兰;180,4.前往鹿奔原南·对话申二;300,5.两条支线·谨慎单选;330,6.支线完成·返回杨悦",szName="奇遇提示0"},{key="奇遇提示1",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="对话·杨悦·比武擂台·朝行"},{key="奇遇提示2",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="前往·鹿奔原东·对话·思兰"},{key="奇遇提示3",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="前往·鹿奔原南·对话·申二"},{key="奇遇提示4",nClass=14,nFrame=1,nIcon=13,nTime=600,szName="谨慎·两条支线二选一·单选"},{key="奇遇提示5",nClass=14,nFrame=5,nIcon=123,nTime=600,szName="申二剜肉线·直接剜肉·杨悦"},{key="奇遇提示6",nClass=14,nFrame=6,nIcon=1239,nTime=600,szName="思兰药方线·多给六炉金龙丹"},{key="奇遇提示7",nClass=14,nFrame=6,nIcon=1369,nTime=600,szName="准备·金针·烟|金针·影"},{key="奇遇提示8",nClass=14,nFrame=6,nIcon=1368,nTime=600,szName="截元丹|逍遥散|佳·纳元丹"},{key="奇遇提示9",nClass=14,nFrame=7,nIcon=1338,nTime=600,szName="对话·思兰·返回·杨悦"}}},
@@ -11634,6 +11660,8 @@ return {
 			{szContent="好，这就开始。随我来!",szTarget="赵宫商",tCountdown={{key="门派事件2",nClass=14,nFrame=3,nIcon=13,nTime=10,szName="门派事件2·音律之试·幻影·开启"}}},
 			{szContent="壁垒的坚固程度往往与抚琴者的内力相合。众位侠士花了这许时间才破除壁垒，可见贤弟的弦歌比几月前又精进了。",szTarget="杨青月",tCountdown={{key="门派事件1",nClass=14,nFrame=3,nIcon=13,nTime=5,szName="门派事件1·音律之试·结束"}}},
 			{szContent="开始罢。",szTarget="韩非池",tCountdown={{key="门派事件1",nClass=14,nFrame=3,nIcon=13,nTime=10,szName="门派事件1·音律之试·琴·开启"}}},
+			{szContent="元子敬似乎已先行一步，你也去寻他们吧。",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="返回·万花·乱世·薛荣戎"}}},
+			{szContent="师兄说得是。",szTarget="桑来照",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话·桑来照·微山书院·元子敬"}}},
 			{szContent="看来他两人已重归于好，别忘了正事快去问一下吧",tCountdown={{key="奇遇提示1",nClass=14,nFrame=7,nIcon=12373,nTime=60,szName="对话·高跖·对话·邓斌"},{key="奇遇提示2",nClass=14,nFrame=7,nIcon=12373,nTime=60,szName="完成·宠物奇遇·儿女事"},{key="奇遇提示3",nClass=14,nFrame=7,nIcon=12373,nTime=60,szName="获得·小乌龟星辰·驯养"}}},
 			{szContent="他们果然就是行窃的人，且先前去试探一下口风，看能不能知道些来龙去脉",tCountdown={{key="奇遇提示0",nClass=14,nFrame=0,nIcon=12373,nTime=0,szName="奇遇提示0"},{key="奇遇提示1",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="准备·浣花笺·朱砂墨"},{key="奇遇提示2",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="对话·高跖·前往·御射场"},{key="奇遇提示3",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="对话·石芊芊·返回·高跖"}}},
 			{szContent="那人似乎是往思齐书院的方向去了，快快去追",tCountdown={{key="奇遇提示0",nClass=14,nFrame=0,nIcon=12373,nRefresh=0,nTime="30,前往思齐书院·对话高跖;40,可提前打开快捷商城准备;60,各购买1个·[浣花笺][朱砂墨];90,可额外获得·六炉金龙丹;120,注意提交材料时选对选项",szName="奇遇提示0"},{key="奇遇提示1",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="前往·思齐书院·对话·高跖"},{key="奇遇提示2",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="等待·剧情结束·对话·高跖"},{key="奇遇提示3",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="准备·浣花笺·朱砂墨·高跖"}}},
@@ -12005,6 +12033,10 @@ return {
 			{szContent="大侠饶命！大侠饶命！",szTarget="戴厄仁",tCountdown={{bHold=true,key="奇遇提示1",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="前往·扬州内城·木桩区东边"},{bHold=true,key="奇遇提示2",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="对话·欧阳禄·前往·杂货区"},{bHold=true,key="奇遇提示3",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="对话·李玉芝·选项二·免费"},{bHold=true,key="奇遇提示4",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="返回·欧阳禄·返回·枫叶泊"}}},
 			{szContent="嘿，今儿算你走运。来来来，给你看个好东西。",szTarget="泥鳅",tCountdown={{key="奇遇提示0",nClass=14,nFrame=0,nIcon=12373,nRefresh=0,nTime="5,恭喜触发·一枝栖·夭夭;15,奇遇不封印·约10分钟完成",szName="奇遇提示0"},{key="奇遇提示1",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="对话·泥鳅·前往·白沙津渡"},{key="奇遇提示2",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="对话·戴厄仁·攻击·再对话"},{key="奇遇提示3",nClass=14,nFrame=7,nIcon=12373,nTime=600,szName="前往·扬州内城·木桩区东边"}}},
 		},
+		[473] = {
+			{szContent="哈哈哈，妙极！",szTarget="元子敬",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话薛荣戎·返回长安·薛荣戎"}}},
+			{szContent="去思齐书市打听一下吧。",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="神行·长歌门·思齐书市·桑来照"}}},
+		},
 		[475] = {
 			{szContent="多谢各位仗义相助，在下的伤已经好的差不多了！",szNote="落难侠客·奖励包裹",szTarget="落难侠客",tCountdown={{key="落难侠客",nClass=14,nFrame=6,nIcon=726,nTime=20,szName="落难侠客·奖励包裹·出现"}}},
 		},
@@ -12317,6 +12349,6 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1796551554,
+		nTimeStamp = 1797164831,
 	},
 }
