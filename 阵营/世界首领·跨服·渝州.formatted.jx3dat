@@ -25,6 +25,7 @@ return {
 			{dwID=25894,nLevel=1,nScrutinyType=1,szNote="拍卖分红·周三",tCountdown={{key="拍卖分红",nClass=1,nFrame=0,nIcon=13547,nTime=20,szName="拍卖分红·已获得·未拾取"}}},
 			{dwID=25895,nLevel=1,nScrutinyType=1,szNote="拍卖分红·周五",tCountdown={{key="拍卖分红",nClass=1,nFrame=0,nIcon=13547,nTime=20,szName="拍卖分红·已获得·未拾取"}}},
 			{dwID=6704,nIcon=3556,nLevel=1,nScrutinyType=1,szName="战利品",szNote="野外世界首领掉落",tCountdown={{key="拍卖分红",nClass=1,nFrame=1,nIcon=3556,nRefresh=2,nTime=10,szName="世界首领·战利品·已拾取"}}},
+			{{bBuffList=true,bScreenHead=true,bTeamPanel=true},col={31,63,255},dwID=12002,nLevel=1,nScrutinyType=2,szNote="独孤修·黄泉浊浪"},
 		},
 	},
 	DOODAD = {
@@ -68,7 +69,7 @@ return {
 	},
 	TALK = {},
 	__meta = {
-		nTimeStamp = 1793782520,
+		nTimeStamp = 1797164684,
 		szAuthor = "荷花鲤",
 		szCustomVoicePacketUUID = "5b59a5b3-cc6f-4234-ac68-48518f64c3d6",
 		szEdition = "zhcn_hd",

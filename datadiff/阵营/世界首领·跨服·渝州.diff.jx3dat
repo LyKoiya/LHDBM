@@ -1,0 +1,15 @@
+return {
+	DEBUFF = {
+		[838] = {
+			{{bBuffList=true,bScreenHead=true,bTeamPanel=true},LH={szChanged="ADD"},col={31,63,255},dwID=12002,nLevel=1,nScrutinyType=2,szNote="ADD¡¤¶À¹ÂÐÞ¡¤»ÆÈª×ÇÀË"},
+		},
+	},
+},{
+	ADD = {
+		DEBUFF = {
+			[838] = {
+				{{bBuffList=true,bScreenHead=true,bTeamPanel=true},LH={szChanged="ADD"},col={31,63,255},dwID=12002,nLevel=1,nScrutinyType=2,szNote="ADD¡¤¶À¹ÂÐÞ¡¤»ÆÈª×ÇÀË"},
+			},
+		},
+	},
+}
