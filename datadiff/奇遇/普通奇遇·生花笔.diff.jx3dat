@@ -1,0 +1,127 @@
+return {
+	CASTING = {
+		[15] = {
+			{LH={szChanged="ADD"},dwID=41083,nLevel=1,nScrutinyType=1,szNote="ADD·生花笔·离开"},
+			{LH={szChanged="ADD"},dwID=41082,nLevel=1,nScrutinyType=1,szNote="ADD·生花笔·接待粉丝"},
+			{LH={szChanged="ADD"},dwID=41114,nLevel=1,nScrutinyType=1,szNote="ADD·生花笔·签名"},
+		},
+	},
+	DEBUFF = {
+		[15] = {
+			{{bBuffList=true},LH={szChanged="ADD"},col={255,255,0},dwID=30970,nIcon=6960,nLevel=1,nScrutinyType=1,szName="签售",szNote="ADD·生花笔-入座签售"},
+			{{bBuffList=true},LH={szChanged="ADD"},col={255,255,0},dwID=13344,nIcon=2119,nLevel=1,nScrutinyType=1,szName="剧情",szNote="ADD·交互锁定操作"},
+		},
+	},
+	DOODAD = {
+		[15] = {
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=20,szDisplay="签售·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=11239,szName="签售座椅",szNote="ADD·生花笔·签售座椅"},
+		},
+		[473] = {
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="书籍·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=11240,szName="书籍",szNote="ADD·生花笔·书籍"},
+		},
+	},
+	NPC = {
+		[-1] = {
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="机关小猪·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,255},dwID=132686,nFrame=47,szNote="ADD·生花笔·机关小猪"},
+		},
+		[15] = {
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="薛荣戎·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132629,nFrame=47,szNote="ADD·生花笔·薛荣戎"},
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="书馆主事·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132630,nFrame=47,szNote="ADD·生花笔·书馆主事"},
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="薛荣戎·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132803,nFrame=47,szNote="ADD·生花笔·薛荣戎"},
+		},
+		[213] = {
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="桑来照·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132632,nFrame=47,szNote="ADD·生花笔·桑来照"},
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=60,szDisplay="元子敬·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132633,nFrame=47,szNote="ADD·生花笔·元子敬"},
+		},
+		[473] = {
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="薛荣戎·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132629,nFrame=47,szNote="ADD·生花笔·薛荣戎"},
+		},
+	},
+	TALK = {
+		[-9] = {
+			{LH={szChanged="ADD"},szContent="咳咳……总之元子敬这般轻佻书法，绝非正途，文璞你万万不可学他。",szNote="ADD·",szTarget="贺闲"},
+			{LH={szChanged="ADD"},szContent="这字迹有点眼熟，我似乎是见过的，但一时想不起来……",szNote="ADD·",szTarget="桑来照"},
+			{LH={szChanged="ADD"},szContent="贺师兄，我们是在找人。侠士的朋友收到一封匿名书信，是思齐书市特产的九思墨写成，便来问问我是否认得上头的字迹。",szNote="ADD·",szTarget="桑来照"},
+			{LH={szChanged="ADD"},szContent="让我看看……这字迹是元子敬的。",szNote="ADD·",szTarget="贺闲"},
+			{LH={szChanged="ADD"},szContent="长歌门人行书最重风骨，骨正则势正，尤以遒劲健秀为贵。除了元子敬，门中还有谁会把字写得如花间蝶舞一般？",szNote="ADD·",szTarget="贺闲"},
+			{LH={szChanged="ADD"},szContent="我记得赵宫商师叔的字迹也挺飘逸的……",szNote="ADD·",szTarget="桑来照"},
+		},
+		[15] = {
+			{LH={szChanged="ADD"},szContent="书馆不是说我的话本卖得很好吗？怎么一个读者也没来？",szNote="ADD·",szTarget="薛荣戎",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=30,szName="对话·薛荣戎·书馆主事"}}},
+			{LH={szChanged="ADD"},szContent="不好，书馆主事来了，在下还有要事，先行一步。",szNote="ADD·",szTarget="薛荣戎",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话·书馆主事·神行·万花乱世"},{bHold=true,key="奇遇提示1",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="前往·浮曦渡·对话·薛荣戎"}}},
+			{LH={szChanged="ADD"},szContent="这都要感谢读者的支持。",szNote="ADD·",szTarget="薛荣戎",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=20,szName="对话·薛荣戎·完成奇遇"}}},
+		},
+		[213] = {
+			{LH={szChanged="ADD"},szContent="师兄说得是。",szNote="ADD·",szTarget="桑来照",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话·桑来照·微山书院·元子敬"}}},
+			{LH={szChanged="ADD"},szContent="元子敬似乎已先行一步，你也去寻他们吧。",szNote="ADD·",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="返回·万花·乱世·薛荣戎"}}},
+		},
+		[473] = {
+			{LH={szChanged="ADD"},szContent="去思齐书市打听一下吧。",szNote="ADD·",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="神行·长歌门·思齐书市·桑来照"}}},
+			{LH={szChanged="ADD"},szContent="哈哈哈，妙极！",szNote="ADD·",szTarget="元子敬",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话薛荣戎·返回长安·薛荣戎"}}},
+		},
+	},
+},{
+	ADD = {
+		CASTING = {
+			[15] = {
+				{LH={szChanged="ADD"},dwID=41083,nLevel=1,nScrutinyType=1,szNote="ADD·生花笔·离开"},
+				{LH={szChanged="ADD"},dwID=41082,nLevel=1,nScrutinyType=1,szNote="ADD·生花笔·接待粉丝"},
+				{LH={szChanged="ADD"},dwID=41114,nLevel=1,nScrutinyType=1,szNote="ADD·生花笔·签名"},
+			},
+		},
+		DEBUFF = {
+			[15] = {
+				{{bBuffList=true},LH={szChanged="ADD"},col={255,255,0},dwID=30970,nIcon=6960,nLevel=1,nScrutinyType=1,szName="签售",szNote="ADD·生花笔-入座签售"},
+				{{bBuffList=true},LH={szChanged="ADD"},col={255,255,0},dwID=13344,nIcon=2119,nLevel=1,nScrutinyType=1,szName="剧情",szNote="ADD·交互锁定操作"},
+			},
+		},
+		DOODAD = {
+			[15] = {
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=20,szDisplay="签售·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=11239,szName="签售座椅",szNote="ADD·生花笔·签售座椅"},
+			},
+			[473] = {
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="书籍·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=11240,szName="书籍",szNote="ADD·生花笔·书籍"},
+			},
+		},
+		NPC = {
+			[-1] = {
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="机关小猪·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,255},dwID=132686,nFrame=47,szNote="ADD·生花笔·机关小猪"},
+			},
+			[15] = {
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="薛荣戎·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132629,nFrame=47,szNote="ADD·生花笔·薛荣戎"},
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="书馆主事·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132630,nFrame=47,szNote="ADD·生花笔·书馆主事"},
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="薛荣戎·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132803,nFrame=47,szNote="ADD·生花笔·薛荣戎"},
+			},
+			[213] = {
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="桑来照·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132632,nFrame=47,szNote="ADD·生花笔·桑来照"},
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=60,szDisplay="元子敬·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132633,nFrame=47,szNote="ADD·生花笔·元子敬"},
+			},
+			[473] = {
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="薛荣戎·生花笔",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=132629,nFrame=47,szNote="ADD·生花笔·薛荣戎"},
+			},
+		},
+		TALK = {
+			[-9] = {
+				{LH={szChanged="ADD"},szContent="咳咳……总之元子敬这般轻佻书法，绝非正途，文璞你万万不可学他。",szNote="ADD·",szTarget="贺闲"},
+				{LH={szChanged="ADD"},szContent="这字迹有点眼熟，我似乎是见过的，但一时想不起来……",szNote="ADD·",szTarget="桑来照"},
+				{LH={szChanged="ADD"},szContent="贺师兄，我们是在找人。侠士的朋友收到一封匿名书信，是思齐书市特产的九思墨写成，便来问问我是否认得上头的字迹。",szNote="ADD·",szTarget="桑来照"},
+				{LH={szChanged="ADD"},szContent="让我看看……这字迹是元子敬的。",szNote="ADD·",szTarget="贺闲"},
+				{LH={szChanged="ADD"},szContent="长歌门人行书最重风骨，骨正则势正，尤以遒劲健秀为贵。除了元子敬，门中还有谁会把字写得如花间蝶舞一般？",szNote="ADD·",szTarget="贺闲"},
+				{LH={szChanged="ADD"},szContent="我记得赵宫商师叔的字迹也挺飘逸的……",szNote="ADD·",szTarget="桑来照"},
+			},
+			[15] = {
+				{LH={szChanged="ADD"},szContent="书馆不是说我的话本卖得很好吗？怎么一个读者也没来？",szNote="ADD·",szTarget="薛荣戎",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=30,szName="对话·薛荣戎·书馆主事"}}},
+				{LH={szChanged="ADD"},szContent="不好，书馆主事来了，在下还有要事，先行一步。",szNote="ADD·",szTarget="薛荣戎",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话·书馆主事·神行·万花乱世"},{bHold=true,key="奇遇提示1",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="前往·浮曦渡·对话·薛荣戎"}}},
+				{LH={szChanged="ADD"},szContent="这都要感谢读者的支持。",szNote="ADD·",szTarget="薛荣戎",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=20,szName="对话·薛荣戎·完成奇遇"}}},
+			},
+			[213] = {
+				{LH={szChanged="ADD"},szContent="师兄说得是。",szNote="ADD·",szTarget="桑来照",tCountdown={{key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话·桑来照·微山书院·元子敬"}}},
+				{LH={szChanged="ADD"},szContent="元子敬似乎已先行一步，你也去寻他们吧。",szNote="ADD·",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="返回·万花·乱世·薛荣戎"}}},
+			},
+			[473] = {
+				{LH={szChanged="ADD"},szContent="去思齐书市打听一下吧。",szNote="ADD·",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="神行·长歌门·思齐书市·桑来照"}}},
+				{LH={szChanged="ADD"},szContent="哈哈哈，妙极！",szNote="ADD·",szTarget="元子敬",tCountdown={{bHold=true,key="奇遇提示0",nClass=14,nFrame=7,nIcon=12371,nTime=60,szName="对话薛荣戎·返回长安·薛荣戎"}}},
+			},
+		},
+	},
+}
