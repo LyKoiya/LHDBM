@@ -1,14 +1,26 @@
 return {
 	CHAT = {
-		[-1] = {
-			{[20]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="龙骧驰竞·排队开始",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}}},col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="MODIFY·龙骧驰竞·开始排队",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}},
+		[330] = {
+			{[20]={bCenterAlarm=true,bFullScreen=true,bTeamChannel=true},LH={szChanged="MODIFY",tOld={[20]={bCenterAlarm=true,bFullScreen=true,bTeamChannel=true},bReg=true,col={255,255,255},szContent="^江湖快马飞报！(.-)侠士“(.-)”在龙泉府捕获(%d-)级稀有坐骑[马]-“(.-)”",szNote="{$1}[{$2}]·捕获·{$4}",tCountdown={{key="阵营活动",nClass=20,nFrame=8,nIcon=21034,nTime=60,szName="{$1}[{$2}]捕获·{$4}"}}}},bReg=true,col={255,255,255},szContent="^江湖快马飞报！(.-)侠士“(.-)”在龙泉府捕获(%d-)级稀有坐骑[马]-“(.-)”",szNote="MODIFY·{$1}[{$2}]·捕获·{$4}",tCountdown={{key="阵营活动",nClass=20,nFrame=0,nIcon=21034,nTime=60,szName="{$1}[{$2}]捕获·{$4}"}}},
+		},
+	},
+	TALK = {
+		[330] = {
+			{[14]={bCenterAlarm=true},LH={szChanged="ADD"},col={255,255,100},szContent="恭喜侠士，成功捕获“的卢”！",szNote="ADD·你成功捕获的卢",tCountdown={{key="阵营活动",nClass=14,nFrame=0,nIcon=21034,nRefresh=2,nTime=30,szName="你成功捕获的卢"}}},
 		},
 	},
 },{
+	ADD = {
+		TALK = {
+			[330] = {
+				{[14]={bCenterAlarm=true},LH={szChanged="ADD"},col={255,255,100},szContent="恭喜侠士，成功捕获“的卢”！",szNote="ADD·你成功捕获的卢",tCountdown={{key="阵营活动",nClass=14,nFrame=0,nIcon=21034,nRefresh=2,nTime=30,szName="你成功捕获的卢"}}},
+			},
+		},
+	},
 	MODIFY = {
 		CHAT = {
-			[-1] = {
-				{[20]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="龙骧驰竞·排队开始",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}}},col={255,255,100},szContent="龙骧驰竞排队正式开始，侠士们速速前往龙泉府地图参与排队。\n",szNote="MODIFY·龙骧驰竞·开始排队",tCountdown={{key="阵营活动",nClass=20,nFrame=-1,nIcon=5815,nRefresh=1,nTime="1,的卢·龙泉府·开始排队;10,的卢·龙泉府·开始排队;60,的卢·龙泉府·等待排队",szName="的卢·龙泉府·开始排队"}}},
+			[330] = {
+				{[20]={bCenterAlarm=true,bFullScreen=true,bTeamChannel=true},LH={szChanged="MODIFY",tOld={[20]={bCenterAlarm=true,bFullScreen=true,bTeamChannel=true},bReg=true,col={255,255,255},szContent="^江湖快马飞报！(.-)侠士“(.-)”在龙泉府捕获(%d-)级稀有坐骑[马]-“(.-)”",szNote="{$1}[{$2}]·捕获·{$4}",tCountdown={{key="阵营活动",nClass=20,nFrame=8,nIcon=21034,nTime=60,szName="{$1}[{$2}]捕获·{$4}"}}}},bReg=true,col={255,255,255},szContent="^江湖快马飞报！(.-)侠士“(.-)”在龙泉府捕获(%d-)级稀有坐骑[马]-“(.-)”",szNote="MODIFY·{$1}[{$2}]·捕获·{$4}",tCountdown={{key="阵营活动",nClass=20,nFrame=0,nIcon=21034,nTime=60,szName="{$1}[{$2}]捕获·{$4}"}}},
 			},
 		},
 	},
