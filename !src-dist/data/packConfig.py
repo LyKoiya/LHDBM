@@ -205,6 +205,11 @@ packList = [
         "Checked": False
     },
     {
+        "Path": "\\联动\\联动活动·道诡异仙.formatted.jx3dat",
+        "Method": "fileMerge",
+        "Checked": True
+    },
+    {
         "Path": "\\模板\\倒计时条·阻断.formatted.jx3dat",
         "Method": "fileMerge",
         "Checked": True

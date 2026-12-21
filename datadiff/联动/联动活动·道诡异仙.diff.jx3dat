@@ -1,0 +1,31 @@
+return {
+	DEBUFF = {
+		[-2] = {
+			{{bBuffList=true},LH={szChanged="ADD"},col={255,255,0},dwID=4665,nIcon=13172,nLevel=1,nScrutinyType=1,szName="上香",szNote="ADD·禁操作"},
+			{LH={szChanged="ADD"},dwID=36032,nIcon=18640,nLevel=1,nScrutinyType=1,szName="红尘不渡",szNote="ADD·诡界求真·红尘不渡"},
+			{{bTeamPanel=true},LH={szChanged="ADD"},aCataclysmBuff={{nPriority=43,szReminder="逃"}},dwID=36000,nLevel=1,nScrutinyType=2,szNote="ADD·逃兵·禁令·诡界求真"},
+		},
+	},
+	NPC = {
+		[-2] = {
+			{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=3,szDisplay="香炉·红尘不渡·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}},{nMaxDistance=30,szDisplay="香炉·红尘不渡",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,255},dwID=142440,nFrame=47,szNote="ADD·诡界求真·香炉"},
+			{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="李火旺·诡界求真",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=141966,nFrame=47,szNote="ADD·诡界求真·李火旺"},
+		},
+	},
+},{
+	ADD = {
+		DEBUFF = {
+			[-2] = {
+				{{bBuffList=true},LH={szChanged="ADD"},col={255,255,0},dwID=4665,nIcon=13172,nLevel=1,nScrutinyType=1,szName="上香",szNote="ADD·禁操作"},
+				{LH={szChanged="ADD"},dwID=36032,nIcon=18640,nLevel=1,nScrutinyType=1,szName="红尘不渡",szNote="ADD·诡界求真·红尘不渡"},
+				{{bTeamPanel=true},LH={szChanged="ADD"},aCataclysmBuff={{nPriority=43,szReminder="逃"}},dwID=36000,nLevel=1,nScrutinyType=2,szNote="ADD·逃兵·禁令·诡界求真"},
+			},
+		},
+		NPC = {
+			[-2] = {
+				{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=3,szDisplay="香炉·红尘不渡·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}},{nMaxDistance=30,szDisplay="香炉·红尘不渡",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,255},dwID=142440,nFrame=47,szNote="ADD·诡界求真·香炉"},
+				{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="李火旺·诡界求真",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=141966,nFrame=47,szNote="ADD·诡界求真·李火旺"},
+			},
+		},
+	},
+}
