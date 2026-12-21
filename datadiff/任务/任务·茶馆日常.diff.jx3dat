@@ -1,0 +1,25 @@
+return {
+	NPC = {
+		[151] = {
+			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=24437,nFrame=47,szNote="茶馆·鬼祟的狼牙军士"}},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=24437,nFrame=47,szNote="MODIFY·茶馆·鬼祟的狼牙军士"},
+			{[3]={bCenterAlarm=true,bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true},aFocus={{nMaxDistance=0,szDisplay="求助的流民·心慈手软",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23687,nFrame=47,szNote="茶馆·求助的流民"}},aFocus={{nMaxDistance=0,szDisplay="求助的流民·心慈手软",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23687,nFrame=47,szNote="MODIFY·茶馆·求助的流民"},
+			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23689,nFrame=47,szNote="茶馆·遇害的流民"}},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23689,nFrame=47,szNote="MODIFY·茶馆·遇害的流民"},
+		},
+		[194] = {
+			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=20,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},col={255,50,50},dwID=45044,nFrame=50,szNote="茶馆·蜂群"}},aFocus={{nMaxDistance=20,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},col={255,50,50},dwID=45044,nFrame=50,szNote="MODIFY·茶馆·蜂群"},
+		},
+	},
+},{
+	MODIFY = {
+		NPC = {
+			[151] = {
+				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=24437,nFrame=47,szNote="茶馆·鬼祟的狼牙军士"}},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=24437,nFrame=47,szNote="MODIFY·茶馆·鬼祟的狼牙军士"},
+				{[3]={bCenterAlarm=true,bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true},aFocus={{nMaxDistance=0,szDisplay="求助的流民·心慈手软",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23687,nFrame=47,szNote="茶馆·求助的流民"}},aFocus={{nMaxDistance=0,szDisplay="求助的流民·心慈手软",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23687,nFrame=47,szNote="MODIFY·茶馆·求助的流民"},
+				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23689,nFrame=47,szNote="茶馆·遇害的流民"}},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23689,nFrame=47,szNote="MODIFY·茶馆·遇害的流民"},
+			},
+			[194] = {
+				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=20,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},col={255,50,50},dwID=45044,nFrame=50,szNote="茶馆·蜂群"}},aFocus={{nMaxDistance=20,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},col={255,50,50},dwID=45044,nFrame=50,szNote="MODIFY·茶馆·蜂群"},
+			},
+		},
+	},
+}

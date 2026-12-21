@@ -157,11 +157,11 @@ return {
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=60,szDisplay="梁笑堂",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={255,255,0},dwID=16170,nFrame=47,szNote="梁笑堂"},
 		},
 		[151] = {
-			{aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=24437,nFrame=47,szNote="茶馆·鬼祟的狼牙军士"},
+			{[3]={bScreenHead=true},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=24437,nFrame=47,szNote="茶馆·鬼祟的狼牙军士"},
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23674,nFrame=47,szNote="梁笑堂"},
 			{[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{nMaxDistance=0,szDisplay="胖子·茶馆悬赏",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=24192,nFrame=47,szNote="茶馆·胖子"},
-			{[3]={bCenterAlarm=true},aFocus={{nMaxDistance=0,szDisplay="求助的流民·心慈手软",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23687,nFrame=47,szNote="茶馆·求助的流民"},
-			{aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23689,nFrame=47,szNote="茶馆·遇害的流民"},
+			{[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{nMaxDistance=0,szDisplay="求助的流民·心慈手软",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23687,nFrame=47,szNote="茶馆·求助的流民"},
+			{[3]={bScreenHead=true},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=23689,nFrame=47,szNote="茶馆·遇害的流民"},
 		},
 		[156] = {
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=24437,nFrame=47,szNote="茶馆·鬼祟的狼牙军士"},
@@ -173,7 +173,7 @@ return {
 		[194] = {
 			{[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,255},dwID=46403,nFrame=47,szNote="茶馆·流民"},
 			{aFocus={{nMaxDistance=60,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={255,50,50},dwID=45043,nFrame=47,szNote="茶馆·吉吉飞",tCountdown={{key="茶馆提示",nClass=3,nFrame=5,nIcon=3872,nTime=10,szName="吉吉飞·记得切心法"}},tKungFu={["SKILL#10028"]=true,["SKILL#10080"]=true,["SKILL#10176"]=true,["SKILL#10448"]=true,["SKILL#10626"]=true}},
-			{aFocus={{nMaxDistance=20,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},col={255,50,50},dwID=45044,nFrame=50,szNote="茶馆·蜂群"},
+			{[3]={bScreenHead=true},aFocus={{nMaxDistance=20,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},col={255,50,50},dwID=45044,nFrame=50,szNote="茶馆·蜂群"},
 			{aFocus={{nMaxDistance=10,tLife={bEnable=false,nValue=1,szOperator=">"},tRelation={bAll=false,bAlly=true,bEnemy=false}},{nMaxDistance=20,tLife={bEnable=true,nValue=50,szOperator=">"},tRelation={bAll=false,bAlly=true,bEnemy=false}}},dwID=47882,nFrame=47,szNote="茶馆·落难侠客"},
 			{[3]={bScreenHead=true},dwID=46398,nFrame=47,szNote="茶馆·叶子期"},
 		},
@@ -254,7 +254,7 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1791190288,
+		nTimeStamp = 1797876676,
 		szAuthor = "荷花鲤",
 		szCustomVoicePacketUUID = "5b59a5b3-cc6f-4234-ac68-48518f64c3d6",
 		szEdition = "zhcn_hd",
