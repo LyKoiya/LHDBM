@@ -230,6 +230,9 @@ return {
 		},
 	},
 	DOODAD = {
+		[74] = {
+			{aFocus={{nMaxDistance=6,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=3148,szNote="冬至节·帮会饺子宴席"},
+		},
 		[451] = {
 			{[17]={bCenterAlarm=true},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=9536,szNote="寒玉"},
 			{aFocus={{nMaxDistance=6,szDisplay="远古石碑·离开",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=9537,szNote="远古石碑"},
@@ -242,8 +245,10 @@ return {
 	},
 	NPC = {
 		[-2] = {
-			{[3]={bScreenHead=true},aFocus={{nMaxDistance=3,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=113500,nFrame=52,szNote="冬至·冬至货品"},
-			{[3]={bScreenHead=true},aFocus={{nMaxDistance=30,szDisplay="甄香·温泉山庄·接引",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69143,nFrame=47,szNote="冬至·甄香·温泉山庄"},
+			{[3]={bScreenHead=true},aFocus={{nMaxDistance=3,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=113500,nFrame=52,szNote="冬至节·冬至货品"},
+			{[3]={bScreenHead=true},aFocus={{nMaxDistance=30,szDisplay="甄香·温泉山庄·接引",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69143,nFrame=47,szNote="冬至节·甄香·温泉山庄"},
+			{aFocus={{nMaxDistance=6,szDisplay="田甜·冬至节",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69141,nFrame=47,szNote="冬至节·田甜"},
+			{[3]={bScreenHead=true},aFocus={{nMaxDistance=6,szDisplay="尤泽煦·冬至节",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=6561,nFrame=47,szNote="冬至节·尤泽煦"},
 		},
 		[451] = {
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=60,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69137,nFrame=47},
@@ -309,6 +314,9 @@ return {
 		},
 	},
 	TALK = {
+		[-2] = {
+			{[14]={bScreenHead=true},col={0,255,0},szContent="我已经有很多彩球了，您拿去扔给别人吧。",szNote="{$}",szTarget="%"},
+		},
 		[451] = {
 			{[14]={bCenterAlarm=true},szContent="赵云谏成为山庄门客。",szNote="天策·赵云谏·防御·外功",szTarget="%",tCountdown={{key="门客·赵云谏",nClass=14,nFrame=6,nIcon=643,nTime=10,szName="天策·赵云谏·防御·外功"}}},
 			{[14]={bCenterAlarm=true},szContent="季雪鹤成为山庄门客。",szNote="纯阳·季雪鹤·输出·混元",szTarget="%",tCountdown={{key="门客·季雪鹤",nClass=14,nFrame=6,nIcon=7511,nTime=10,szName="纯阳·季雪鹤·输出·混元"}}},
@@ -363,7 +371,7 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1793094710,
+		nTimeStamp = 1797841666,
 		szAuthor = "荷花鲤",
 		szCustomVoicePacketUUID = "5b59a5b3-cc6f-4234-ac68-48518f64c3d6",
 		szEdition = "zhcn_hd",

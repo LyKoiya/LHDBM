@@ -1,0 +1,47 @@
+return {
+	DOODAD = {
+		[74] = {
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=3148,szNote="ADD·冬至节·帮会饺子宴席"},
+		},
+	},
+	NPC = {
+		[-2] = {
+			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=3,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=113500,nFrame=52,szNote="冬至·冬至货品"}},aFocus={{nMaxDistance=3,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=113500,nFrame=52,szNote="MODIFY·冬至节·冬至货品"},
+			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=30,szDisplay="甄香·温泉山庄·接引",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69143,nFrame=47,szNote="冬至·甄香·温泉山庄"}},aFocus={{nMaxDistance=30,szDisplay="甄香·温泉山庄·接引",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69143,nFrame=47,szNote="MODIFY·冬至节·甄香·温泉山庄"},
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="田甜·冬至节",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69141,nFrame=47,szNote="ADD·冬至节·田甜"},
+			{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="尤泽煦·冬至节",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=6561,nFrame=47,szNote="ADD·冬至节·尤泽煦"},
+		},
+	},
+	TALK = {
+		[-2] = {
+			{[14]={bScreenHead=true},LH={szChanged="ADD"},col={0,255,0},szContent="我已经有很多彩球了，您拿去扔给别人吧。",szNote="ADD·{$}",szTarget="%"},
+		},
+	},
+},{
+	ADD = {
+		DOODAD = {
+			[74] = {
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=3148,szNote="ADD·冬至节·帮会饺子宴席"},
+			},
+		},
+		NPC = {
+			[-2] = {
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="田甜·冬至节",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69141,nFrame=47,szNote="ADD·冬至节·田甜"},
+				{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="尤泽煦·冬至节",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=6561,nFrame=47,szNote="ADD·冬至节·尤泽煦"},
+			},
+		},
+		TALK = {
+			[-2] = {
+				{[14]={bScreenHead=true},LH={szChanged="ADD"},col={0,255,0},szContent="我已经有很多彩球了，您拿去扔给别人吧。",szNote="ADD·{$}",szTarget="%"},
+			},
+		},
+	},
+	MODIFY = {
+		NPC = {
+			[-2] = {
+				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=3,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=113500,nFrame=52,szNote="冬至·冬至货品"}},aFocus={{nMaxDistance=3,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=113500,nFrame=52,szNote="MODIFY·冬至节·冬至货品"},
+				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=30,szDisplay="甄香·温泉山庄·接引",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69143,nFrame=47,szNote="冬至·甄香·温泉山庄"}},aFocus={{nMaxDistance=30,szDisplay="甄香·温泉山庄·接引",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69143,nFrame=47,szNote="MODIFY·冬至节·甄香·温泉山庄"},
+			},
+		},
+	},
+}
