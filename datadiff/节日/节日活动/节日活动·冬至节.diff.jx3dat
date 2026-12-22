@@ -1,160 +1,68 @@
 return {
-	BUFF = {
-		[451] = {
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=1}},bCheckLevel=true,dwID=22148,nLevel=1,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=2}},bCheckLevel=true,dwID=22148,nLevel=2,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=3}},bCheckLevel=true,dwID=22148,nLevel=3,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=4}},bCheckLevel=true,dwID=22148,nLevel=4,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=7}},bCheckLevel=true,dwID=22148,nLevel=7,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22146,nLevel=1}},bCheckLevel=true,dwID=22146,nLevel=1,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22146,nLevel=2}},bCheckLevel=true,dwID=22146,nLevel=2,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22146,nLevel=3}},bCheckLevel=true,dwID=22146,nLevel=3,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22146,nLevel=4}},bCheckLevel=true,dwID=22146,nLevel=4,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22147,nLevel=1}},bCheckLevel=true,dwID=22147,nLevel=1,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22147,nLevel=2}},bCheckLevel=true,dwID=22147,nLevel=2,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22147,nLevel=3}},bCheckLevel=true,dwID=22147,nLevel=3,szNote="MODIFY·"},
-			{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22147,nLevel=4}},bCheckLevel=true,dwID=22147,nLevel=4,szNote="MODIFY·"},
-		},
-	},
 	CASTING = {
 		[451] = {
-			{LH={szChanged="ADD"},dwID=47114,nLevel=1,nScrutinyType=1,szNote="ADD·门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=9,nFrame=4,nIcon=25373,nRefresh=0,nTime="30,霸刀·四面楚歌·冷却;32,霸刀·四面楚歌·就绪",szName="四面楚歌·冷却"}}},
-		},
-	},
-	CHAT = {
-		[451] = {
-			{LH={szChanged="MODIFY",tOld={szContent="叶方卉成为山庄门客。\n",szNote="门客·藏剑·叶方卉",tCountdown={{key="门客·青圃",nClass=20,nFrame=6,nIcon=13,nTime=0,szName="门客·青圃"},{key="门客·叶方卉",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="藏剑·叶方卉·输出·外功"}}}},szContent="叶方卉成为山庄门客。\n",szNote="MODIFY·门客·藏剑·叶方卉",tCountdown={{key="门客·青圃",nClass=20,nFrame=6,nIcon=13,nTime=0,szName="门客·青圃"},{key="门客·叶方卉",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="藏剑·叶方卉·士气·外功"}}},
-			{LH={szChanged="MODIFY",tOld={szContent="风眠成为山庄门客。\n",szNote="门客·凌雪·风眠",tCountdown={{key="门客·风眠",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="凌雪·风眠·输出·外功"}}}},szContent="风眠成为山庄门客。\n",szNote="MODIFY·门客·凌雪·风眠",tCountdown={{key="门客·风眠",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="凌雪·风眠·士气·外功"}}},
-			{[20]={bCenterAlarm=true},LH={szChanged="ADD"},szContent="听【油悠】说，她那儿来了一位特别的客人，得空去瞧瞧吧。\n",szNote="ADD·霸刀·柳无咎·总管油悠处",tCountdown={{key="门客·柳无咎",nClass=20,nFrame=6,nIcon=13,nTime=900,szName="霸刀·柳无咎·总管油悠处"}}},
-			{LH={szChanged="ADD"},szContent="柳无咎成为山庄门客。\n",szNote="ADD·门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
+			{LH={szChanged="MODIFY",tOld={dwID=47114,nLevel=1,nScrutinyType=1,szNote="门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=9,nFrame=4,nIcon=25373,nRefresh=0,nTime="30,霸刀·四面楚歌·冷却;32,霸刀·四面楚歌·就绪",szName="四面楚歌·冷却"}}}},dwID=47114,nLevel=1,nScrutinyType=1,szNote="MODIFY·门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=9,nFrame=4,nIcon=25373,nRefresh=0,nTime="30,霸刀·四面楚歌·冷却;32,霸刀·四面楚歌·就绪",szName="霸刀·四面楚歌·冷却"}}},
 		},
 	},
 	DEBUFF = {
 		[451] = {
-			{{bBuffList=true,bTeamPanel=true},LH={szChanged="ADD"},col={255,255,0},dwID=36261,nLevel=1,nScrutinyType=2,szNote="ADD·捧鲜而行"},
-		},
-	},
-	DOODAD = {
-		[451] = {
-			{LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="四方风味·名厨召帖",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12637,szName="名厨召帖",szNote="ADD·光圈·四方风味·名厨召帖"},
-			{LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="寸地难展·米缸·二楼",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12639,szName="搜索米缸",szNote="ADD·寸地难展·搜索米缸"},
-			{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="拔刀·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12648,szName="拔刀",szNote="ADD·拔刀"},
-			{LH={szChanged="ADD"},aFocus={{nMaxDistance=60,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12649,szNote="ADD·羊肉汤面"},
+			{{bBuffList=true,bTeamPanel=true},LH={szChanged="MODIFY",tOld={{bBuffList=true,bTeamPanel=true},aCataclysmBuff={{col="#FFFFFFFF",nColAlpha=255,nPriority=28,szReminder="袭"}},col={255,255,255},dwID=18843,nLevel=1,szNote="[松舍问霞][抟风令"}},aCataclysmBuff={{col="#FFFFFFFF",nColAlpha=255,nPriority=28,szReminder="袭"}},col={255,255,255},dwID=18843,nLevel=1,szNote="MODIFY·影袭·生命值上限降低20%"},
 		},
 	},
 	NPC = {
 		[451] = {
-			{[3]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true},aFocus={{nMaxDistance=0,szDisplay="桃心·寒玉",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=108139,nFrame=47,szNote="桃心"}},aFocus={{nMaxDistance=3,szDisplay="喂嫩芽·给寒玉·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}},{nMaxDistance=0,szDisplay="喂嫩芽·给寒玉",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=108139,nFrame=47,szNote="MODIFY·桃心"},
-			{[3]={bCenterAlarm=true,bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{}},col={0,255,0},dwID=136197,nFrame=47,szNote="叶方卉"}},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=136197,nFrame=47,szNote="MODIFY·叶方卉"},
-			{[3]={bCenterAlarm=true,bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{}},col={0,255,0},dwID=136199,nFrame=47,szNote="闻苗"}},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=136199,nFrame=47,szNote="MODIFY·闻苗"},
-			{LH={szChanged="MODIFY",tOld={aFocus={{szDisplay="叶方卉",tLife={bEnable=true,nValue=50,szOperator="<"}}},dwID=136132,nFrame=47,szNote="叶方卉",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}}},aFocus={{nMaxDistance=0,szDisplay="叶方卉",tLife={bEnable=true,nValue=50,szOperator="<"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=136132,nFrame=47,szNote="MODIFY·叶方卉",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}},
-			{LH={szChanged="MODIFY",tOld={aFocus={{szDisplay="闻苗",tLife={bEnable=true,nValue=50,szOperator="<"}}},dwID=136056,nFrame=47,szNote="闻苗",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}}},aFocus={{nMaxDistance=0,szDisplay="闻苗",tLife={bEnable=true,nValue=50,szOperator="<"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=136056,nFrame=47,szNote="MODIFY·闻苗",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}},
-			{[3]={bCenterAlarm=true,bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142579,nFrame=47,szNote="ADD·柳无咎"},
-			{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="柳无咎",tLife={bEnable=true,nValue=50,szOperator="<"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=142037,nFrame=47,szNote="ADD·柳无咎",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}},
-			{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=69132,nFrame=47,szNote="ADD·辛杏·温泉食肆"},
-			{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="古丽亚·寸地难展",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=142582,nFrame=47,szNote="ADD·古丽亚·寸地难展"},
+			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=69132,nFrame=47,szNote="辛杏·温泉食肆"}},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69132,nFrame=47,szNote="MODIFY·辛杏·温泉食肆"},
+			{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="宝什·温泉渔趣",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142029,nFrame=65,szNote="ADD·宝什·温泉渔趣"},
 		},
 	},
 	TALK = {
 		[451] = {
-			{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="织心成为山庄门客。",szNote="五毒·织心·治疗·毒性",szTarget="%",tCountdown={{key="门客·织心",nClass=14,nFrame=6,nIcon=13447,nRefresh=0,nTime=10,szName="五毒·织心·治疗·毒性"}}}},szContent="织心成为山庄门客。",szNote="MODIFY·五毒·织心·治疗·毒性",szTarget="%",tCountdown={{key="门客·织心",nClass=14,nFrame=6,nIcon=13447,nTime=10,szName="五毒·织心·治疗·毒性"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="风眠成为山庄门客。",szNote="凌雪·风眠·输出·外功",szTarget="%",tCountdown={{key="门客·风眠",nClass=14,nFrame=6,nIcon=13524,nTime=10,szName="凌雪·风眠·输出·外功"}}}},szContent="风眠成为山庄门客。",szNote="MODIFY·凌雪·风眠·士气·外功",szTarget="%",tCountdown={{key="门客·风眠",nClass=14,nFrame=6,nIcon=13524,nTime=10,szName="凌雪·风眠·士气·外功"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="叶方卉成为山庄门客。",szNote="藏剑·叶方卉·输出·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=6,nIcon=7502,nTime=10,szName="藏剑·叶方卉·输出·外功"}}}},szContent="叶方卉成为山庄门客。",szNote="MODIFY·藏剑·叶方卉·士气·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=6,nIcon=7502,nTime=10,szName="藏剑·叶方卉·士气·外功"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="门客织心加入队伍！",szNote="五毒·织心·治疗·毒性",szTarget="%",tCountdown={{key="门客·织心",nClass=14,nFrame=7,nIcon=13447,nRefresh=0,nTime=10,szName="五毒·织心·治疗·毒性"}}}},szContent="门客织心加入队伍！",szNote="MODIFY·五毒·织心·治疗·毒性",szTarget="%",tCountdown={{key="门客·织心",nClass=14,nFrame=7,nIcon=13447,nTime=10,szName="五毒·织心·治疗·毒性"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="门客风眠加入队伍！",szNote="凌雪·风眠·输出·外功",szTarget="%",tCountdown={{key="门客·风眠",nClass=14,nFrame=7,nIcon=13524,nTime=10,szName="凌雪·风眠·输出·外功"}}}},szContent="门客风眠加入队伍！",szNote="MODIFY·凌雪·风眠·士气·外功",szTarget="%",tCountdown={{key="门客·风眠",nClass=14,nFrame=7,nIcon=13524,nTime=10,szName="凌雪·风眠·士气·外功"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="门客叶方卉加入队伍！",szNote="藏剑·叶方卉·输出·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=7,nIcon=7502,nTime=10,szName="藏剑·叶方卉·输出·外功"}}}},szContent="门客叶方卉加入队伍！",szNote="MODIFY·藏剑·叶方卉·士气·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=7,nIcon=7502,nTime=10,szName="藏剑·叶方卉·士气·外功"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="ADD"},szContent="柳无咎成为山庄门客。",szNote="ADD·霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=6,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="ADD"},szContent="门客柳无咎加入队伍！",szNote="ADD·霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=6,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="ADD"},bReg=true,szContent="本日营业额和钱减少了(%d+)。",szNote="ADD·营业额减少·{$1}",szTarget="%",tCountdown={{key="事件提示",nClass=14,nFrame=1,nIcon=13,nTime=10,szName="未做事件·营业减少·{$1}"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="ADD"},bReg=true,szContent="^山庄金钱%+(%d-)，今日小游戏剩余额度(%d+)",szNote="ADD·今日额度剩余·{$2}",tCountdown={{nClass=14,nIcon=13,nTime=10,szName="山庄金钱·{$1}/{$2}"}}},
-			{LH={szChanged="ADD"},szContent="欢迎来到甜甜温泉山庄，本场景的存档属于(.-)，也就是您本人。",szNote="ADD·",szTarget="%"},
+			{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="门客柳无咎加入队伍！",szNote="霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=6,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}}},szContent="门客柳无咎加入队伍！",szNote="MODIFY·霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=7,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
+			{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},bReg=true,szContent="^山庄金钱%+(%d-)，今日小游戏剩余额度(%d+)",szNote="今日额度剩余·{$2}",tCountdown={{nClass=14,nIcon=13,nTime=10,szName="山庄金钱·{$1}/{$2}"}}}},bReg=true,szContent="^山庄金钱%+(%d-)，今日小游戏剩余额度(%d+)",szNote="MODIFY·当前经营轮次·剩余上限·{$2}",tCountdown={{key="山庄金钱·0",nClass=14,nIcon=13,nRefresh=3600,nTime=-1,szName="山庄金钱·0"},{key="山庄金钱·{$2}",nClass=14,nFrame=4,nIcon=13,nRefresh=2,nTime=30,szName="小游戏·{$1} / {$2}"},{key="山庄金钱·0",nClass=14,nIcon=13,nTime=-2,szName="山庄金钱·0"},{key="山庄金钱·{$2}",nClass=14,nFrame=2,nIcon=13,nRefresh=1,nTime=30,szName="小游戏上限·经营结算后重置"}}},
+			{LH={szChanged="REMOVE"},szContent="欢迎来到甜甜温泉山庄，本场景的存档属于(.-)，也就是您本人。",szNote="REMOVE·",szTarget="%"},
+			{LH={szChanged="ADD"},bReg=true,szContent="^欢迎来到甜甜温泉山庄，本场景的存档属于(.-)，",szNote="ADD·存档属于·{$1}",szTarget="%",tCountdown={{key="绣球花",nClass=14,nFrame=6,nIcon=13,nRefresh=2,nTime=30,szName="存档属于·{$1}"},{key="郁金香",nClass=14,nFrame=7,nIcon=13,nRefresh=2,nTime=30,szName="经营手册·可操作所有面板"},{key="牵牛花",nClass=14,nFrame=5,nIcon=13,nRefresh=2,nTime=30,szName="交互咸娴·可上交所有物品"}}},
 		},
 	},
 },{
 	ADD = {
-		CASTING = {
-			[451] = {
-				{LH={szChanged="ADD"},dwID=47114,nLevel=1,nScrutinyType=1,szNote="ADD·门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=9,nFrame=4,nIcon=25373,nRefresh=0,nTime="30,霸刀·四面楚歌·冷却;32,霸刀·四面楚歌·就绪",szName="四面楚歌·冷却"}}},
-			},
-		},
-		CHAT = {
-			[451] = {
-				{[20]={bCenterAlarm=true},LH={szChanged="ADD"},szContent="听【油悠】说，她那儿来了一位特别的客人，得空去瞧瞧吧。\n",szNote="ADD·霸刀·柳无咎·总管油悠处",tCountdown={{key="门客·柳无咎",nClass=20,nFrame=6,nIcon=13,nTime=900,szName="霸刀·柳无咎·总管油悠处"}}},
-				{LH={szChanged="ADD"},szContent="柳无咎成为山庄门客。\n",szNote="ADD·门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
-			},
-		},
-		DEBUFF = {
-			[451] = {
-				{{bBuffList=true,bTeamPanel=true},LH={szChanged="ADD"},col={255,255,0},dwID=36261,nLevel=1,nScrutinyType=2,szNote="ADD·捧鲜而行"},
-			},
-		},
-		DOODAD = {
-			[451] = {
-				{LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="四方风味·名厨召帖",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12637,szName="名厨召帖",szNote="ADD·光圈·四方风味·名厨召帖"},
-				{LH={szChanged="ADD"},aFocus={{nMaxDistance=30,szDisplay="寸地难展·米缸·二楼",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12639,szName="搜索米缸",szNote="ADD·寸地难展·搜索米缸"},
-				{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="拔刀·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12648,szName="拔刀",szNote="ADD·拔刀"},
-				{LH={szChanged="ADD"},aFocus={{nMaxDistance=60,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12649,szNote="ADD·羊肉汤面"},
-			},
-		},
 		NPC = {
 			[451] = {
-				{[3]={bCenterAlarm=true,bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142579,nFrame=47,szNote="ADD·柳无咎"},
-				{LH={szChanged="ADD"},aFocus={{nMaxDistance=0,szDisplay="柳无咎",tLife={bEnable=true,nValue=50,szOperator="<"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=142037,nFrame=47,szNote="ADD·柳无咎",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}},
-				{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=69132,nFrame=47,szNote="ADD·辛杏·温泉食肆"},
-				{LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="古丽亚·寸地难展",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=142582,nFrame=47,szNote="ADD·古丽亚·寸地难展"},
+				{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="宝什·温泉渔趣",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142029,nFrame=65,szNote="ADD·宝什·温泉渔趣"},
 			},
 		},
 		TALK = {
 			[451] = {
-				{[14]={bCenterAlarm=true},LH={szChanged="ADD"},szContent="柳无咎成为山庄门客。",szNote="ADD·霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=6,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
-				{[14]={bCenterAlarm=true},LH={szChanged="ADD"},szContent="门客柳无咎加入队伍！",szNote="ADD·霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=6,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
-				{[14]={bCenterAlarm=true},LH={szChanged="ADD"},bReg=true,szContent="本日营业额和钱减少了(%d+)。",szNote="ADD·营业额减少·{$1}",szTarget="%",tCountdown={{key="事件提示",nClass=14,nFrame=1,nIcon=13,nTime=10,szName="未做事件·营业减少·{$1}"}}},
-				{[14]={bCenterAlarm=true},LH={szChanged="ADD"},bReg=true,szContent="^山庄金钱%+(%d-)，今日小游戏剩余额度(%d+)",szNote="ADD·今日额度剩余·{$2}",tCountdown={{nClass=14,nIcon=13,nTime=10,szName="山庄金钱·{$1}/{$2}"}}},
-				{LH={szChanged="ADD"},szContent="欢迎来到甜甜温泉山庄，本场景的存档属于(.-)，也就是您本人。",szNote="ADD·",szTarget="%"},
+				{LH={szChanged="ADD"},bReg=true,szContent="^欢迎来到甜甜温泉山庄，本场景的存档属于(.-)，",szNote="ADD·存档属于·{$1}",szTarget="%",tCountdown={{key="绣球花",nClass=14,nFrame=6,nIcon=13,nRefresh=2,nTime=30,szName="存档属于·{$1}"},{key="郁金香",nClass=14,nFrame=7,nIcon=13,nRefresh=2,nTime=30,szName="经营手册·可操作所有面板"},{key="牵牛花",nClass=14,nFrame=5,nIcon=13,nRefresh=2,nTime=30,szName="交互咸娴·可上交所有物品"}}},
 			},
 		},
 	},
 	MODIFY = {
-		BUFF = {
+		CASTING = {
 			[451] = {
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=1}},bCheckLevel=true,dwID=22148,nLevel=1,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=2}},bCheckLevel=true,dwID=22148,nLevel=2,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=3}},bCheckLevel=true,dwID=22148,nLevel=3,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=4}},bCheckLevel=true,dwID=22148,nLevel=4,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22148,nLevel=7}},bCheckLevel=true,dwID=22148,nLevel=7,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22146,nLevel=1}},bCheckLevel=true,dwID=22146,nLevel=1,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22146,nLevel=2}},bCheckLevel=true,dwID=22146,nLevel=2,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22146,nLevel=3}},bCheckLevel=true,dwID=22146,nLevel=3,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22146,nLevel=4}},bCheckLevel=true,dwID=22146,nLevel=4,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22147,nLevel=1}},bCheckLevel=true,dwID=22147,nLevel=1,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22147,nLevel=2}},bCheckLevel=true,dwID=22147,nLevel=2,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22147,nLevel=3}},bCheckLevel=true,dwID=22147,nLevel=3,szNote="MODIFY·"},
-				{{bCenterAlarm=true},{bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[2]={bCenterAlarm=true},bCheckLevel=true,dwID=22147,nLevel=4}},bCheckLevel=true,dwID=22147,nLevel=4,szNote="MODIFY·"},
+				{LH={szChanged="MODIFY",tOld={dwID=47114,nLevel=1,nScrutinyType=1,szNote="门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=9,nFrame=4,nIcon=25373,nRefresh=0,nTime="30,霸刀·四面楚歌·冷却;32,霸刀·四面楚歌·就绪",szName="四面楚歌·冷却"}}}},dwID=47114,nLevel=1,nScrutinyType=1,szNote="MODIFY·门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=9,nFrame=4,nIcon=25373,nRefresh=0,nTime="30,霸刀·四面楚歌·冷却;32,霸刀·四面楚歌·就绪",szName="霸刀·四面楚歌·冷却"}}},
 			},
 		},
-		CHAT = {
+		DEBUFF = {
 			[451] = {
-				{LH={szChanged="MODIFY",tOld={szContent="叶方卉成为山庄门客。\n",szNote="门客·藏剑·叶方卉",tCountdown={{key="门客·青圃",nClass=20,nFrame=6,nIcon=13,nTime=0,szName="门客·青圃"},{key="门客·叶方卉",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="藏剑·叶方卉·输出·外功"}}}},szContent="叶方卉成为山庄门客。\n",szNote="MODIFY·门客·藏剑·叶方卉",tCountdown={{key="门客·青圃",nClass=20,nFrame=6,nIcon=13,nTime=0,szName="门客·青圃"},{key="门客·叶方卉",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="藏剑·叶方卉·士气·外功"}}},
-				{LH={szChanged="MODIFY",tOld={szContent="风眠成为山庄门客。\n",szNote="门客·凌雪·风眠",tCountdown={{key="门客·风眠",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="凌雪·风眠·输出·外功"}}}},szContent="风眠成为山庄门客。\n",szNote="MODIFY·门客·凌雪·风眠",tCountdown={{key="门客·风眠",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="凌雪·风眠·士气·外功"}}},
+				{{bBuffList=true,bTeamPanel=true},LH={szChanged="MODIFY",tOld={{bBuffList=true,bTeamPanel=true},aCataclysmBuff={{col="#FFFFFFFF",nColAlpha=255,nPriority=28,szReminder="袭"}},col={255,255,255},dwID=18843,nLevel=1,szNote="[松舍问霞][抟风令"}},aCataclysmBuff={{col="#FFFFFFFF",nColAlpha=255,nPriority=28,szReminder="袭"}},col={255,255,255},dwID=18843,nLevel=1,szNote="MODIFY·影袭·生命值上限降低20%"},
 			},
 		},
 		NPC = {
 			[451] = {
-				{[3]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true},aFocus={{nMaxDistance=0,szDisplay="桃心·寒玉",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=108139,nFrame=47,szNote="桃心"}},aFocus={{nMaxDistance=3,szDisplay="喂嫩芽·给寒玉·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}},{nMaxDistance=0,szDisplay="喂嫩芽·给寒玉",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=108139,nFrame=47,szNote="MODIFY·桃心"},
-				{[3]={bCenterAlarm=true,bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{}},col={0,255,0},dwID=136197,nFrame=47,szNote="叶方卉"}},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=136197,nFrame=47,szNote="MODIFY·叶方卉"},
-				{[3]={bCenterAlarm=true,bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{}},col={0,255,0},dwID=136199,nFrame=47,szNote="闻苗"}},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=136199,nFrame=47,szNote="MODIFY·闻苗"},
-				{LH={szChanged="MODIFY",tOld={aFocus={{szDisplay="叶方卉",tLife={bEnable=true,nValue=50,szOperator="<"}}},dwID=136132,nFrame=47,szNote="叶方卉",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}}},aFocus={{nMaxDistance=0,szDisplay="叶方卉",tLife={bEnable=true,nValue=50,szOperator="<"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=136132,nFrame=47,szNote="MODIFY·叶方卉",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}},
-				{LH={szChanged="MODIFY",tOld={aFocus={{szDisplay="闻苗",tLife={bEnable=true,nValue=50,szOperator="<"}}},dwID=136056,nFrame=47,szNote="闻苗",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}}},aFocus={{nMaxDistance=0,szDisplay="闻苗",tLife={bEnable=true,nValue=50,szOperator="<"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=136056,nFrame=47,szNote="MODIFY·闻苗",tCountdown={{nClass=6,nIcon=13,nTime="0.49-,!"}}},
+				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=69132,nFrame=47,szNote="辛杏·温泉食肆"}},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69132,nFrame=47,szNote="MODIFY·辛杏·温泉食肆"},
 			},
 		},
 		TALK = {
 			[451] = {
-				{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="织心成为山庄门客。",szNote="五毒·织心·治疗·毒性",szTarget="%",tCountdown={{key="门客·织心",nClass=14,nFrame=6,nIcon=13447,nRefresh=0,nTime=10,szName="五毒·织心·治疗·毒性"}}}},szContent="织心成为山庄门客。",szNote="MODIFY·五毒·织心·治疗·毒性",szTarget="%",tCountdown={{key="门客·织心",nClass=14,nFrame=6,nIcon=13447,nTime=10,szName="五毒·织心·治疗·毒性"}}},
-				{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="风眠成为山庄门客。",szNote="凌雪·风眠·输出·外功",szTarget="%",tCountdown={{key="门客·风眠",nClass=14,nFrame=6,nIcon=13524,nTime=10,szName="凌雪·风眠·输出·外功"}}}},szContent="风眠成为山庄门客。",szNote="MODIFY·凌雪·风眠·士气·外功",szTarget="%",tCountdown={{key="门客·风眠",nClass=14,nFrame=6,nIcon=13524,nTime=10,szName="凌雪·风眠·士气·外功"}}},
-				{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="叶方卉成为山庄门客。",szNote="藏剑·叶方卉·输出·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=6,nIcon=7502,nTime=10,szName="藏剑·叶方卉·输出·外功"}}}},szContent="叶方卉成为山庄门客。",szNote="MODIFY·藏剑·叶方卉·士气·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=6,nIcon=7502,nTime=10,szName="藏剑·叶方卉·士气·外功"}}},
-				{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="门客织心加入队伍！",szNote="五毒·织心·治疗·毒性",szTarget="%",tCountdown={{key="门客·织心",nClass=14,nFrame=7,nIcon=13447,nRefresh=0,nTime=10,szName="五毒·织心·治疗·毒性"}}}},szContent="门客织心加入队伍！",szNote="MODIFY·五毒·织心·治疗·毒性",szTarget="%",tCountdown={{key="门客·织心",nClass=14,nFrame=7,nIcon=13447,nTime=10,szName="五毒·织心·治疗·毒性"}}},
-				{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="门客风眠加入队伍！",szNote="凌雪·风眠·输出·外功",szTarget="%",tCountdown={{key="门客·风眠",nClass=14,nFrame=7,nIcon=13524,nTime=10,szName="凌雪·风眠·输出·外功"}}}},szContent="门客风眠加入队伍！",szNote="MODIFY·凌雪·风眠·士气·外功",szTarget="%",tCountdown={{key="门客·风眠",nClass=14,nFrame=7,nIcon=13524,nTime=10,szName="凌雪·风眠·士气·外功"}}},
-				{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="门客叶方卉加入队伍！",szNote="藏剑·叶方卉·输出·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=7,nIcon=7502,nTime=10,szName="藏剑·叶方卉·输出·外功"}}}},szContent="门客叶方卉加入队伍！",szNote="MODIFY·藏剑·叶方卉·士气·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=7,nIcon=7502,nTime=10,szName="藏剑·叶方卉·士气·外功"}}},
+				{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},szContent="门客柳无咎加入队伍！",szNote="霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=6,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}}},szContent="门客柳无咎加入队伍！",szNote="MODIFY·霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=7,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
+				{[14]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[14]={bCenterAlarm=true},bReg=true,szContent="^山庄金钱%+(%d-)，今日小游戏剩余额度(%d+)",szNote="今日额度剩余·{$2}",tCountdown={{nClass=14,nIcon=13,nTime=10,szName="山庄金钱·{$1}/{$2}"}}}},bReg=true,szContent="^山庄金钱%+(%d-)，今日小游戏剩余额度(%d+)",szNote="MODIFY·当前经营轮次·剩余上限·{$2}",tCountdown={{key="山庄金钱·0",nClass=14,nIcon=13,nRefresh=3600,nTime=-1,szName="山庄金钱·0"},{key="山庄金钱·{$2}",nClass=14,nFrame=4,nIcon=13,nRefresh=2,nTime=30,szName="小游戏·{$1} / {$2}"},{key="山庄金钱·0",nClass=14,nIcon=13,nTime=-2,szName="山庄金钱·0"},{key="山庄金钱·{$2}",nClass=14,nFrame=2,nIcon=13,nRefresh=1,nTime=30,szName="小游戏上限·经营结算后重置"}}},
+			},
+		},
+	},
+	REMOVE = {
+		TALK = {
+			[451] = {
+				{LH={szChanged="REMOVE"},szContent="欢迎来到甜甜温泉山庄，本场景的存档属于(.-)，也就是您本人。",szNote="REMOVE·",szTarget="%"},
 			},
 		},
 	},
