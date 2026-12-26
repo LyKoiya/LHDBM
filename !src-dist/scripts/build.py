@@ -113,14 +113,14 @@ def packxlsx(L, szPath, szMethod):
         try:
             
             if sheet.name == "茗伊团队气劲":
-                if szMethod == "fileMerge":
+                if szMethod == "Merge":
                     Ranges = sheet.to_python(skip_empty_area=False)
                     teamBuff(L, Ranges)
                     bTeamBuffFile = True
             else:
                 listStr = xlsx2list(Workbook)
                 for str in listStr:
-                    if szMethod == "fileMerge":
+                    if szMethod == "Merge":
                         L.getglobal("strMerge")
                         L.pushlstringA(str)
                         if L.pcall(1, 0, 0) != 0:
@@ -132,11 +132,14 @@ def packxlsx(L, szPath, szMethod):
 
 # 打包jx3dat文件
 def packjx3dat(L, szPath, szMethod):
-    if szMethod == "fileMerge":
+
         with open(szPath, 'rb') as f:
             data = f.read()
         if data:
-            L.getglobal("strMerge")
+            if szMethod == "Merge":
+                L.getglobal("strMerge")
+            if szMethod == "Append":
+                L.getglobal("strAppend")
             L.pushlstringA(data)
             if L.pcall(1, 0, 0) != 0:
                 print(f"[ERROR] Error calling {szMethod}: {L.tostring(-1)}")
@@ -151,7 +154,7 @@ def xlsx2jx3dat(szDataPath, szSavePath):
             Lua = InitLua()
         Lua.getglobal("fileClear")
         Lua.pcall(0, 0, 0)
-        bTeamBuffFile = packxlsx(Lua, szDataPath, "fileMerge")
+        bTeamBuffFile = packxlsx(Lua, szDataPath, "Merge")
         if bTeamBuffFile:
             Lua.getglobal("teamBuffSave")
             szRetPath = szSavePath[:-len('.formatted.jx3dat')] + '.txt'
@@ -191,7 +194,7 @@ def runPack(filesPath):
         for file_path, file_info in filesPath.items():
             i += 1
             print(f"[{i}/{len(filesPath)}] Checked={file_info['Checked']} {file_info['Method']}: {file_path}")
-            # 只处理选中的且方法为fileMerge的文件
+            # 只处理选中的且方法为Merge的文件
             if file_info['Checked']:
                 if file_path.lower().endswith(('.xls', '.xlsx')):
                     packxlsx(L, file_path, file_info['Method'])
@@ -216,7 +219,7 @@ def runPack(filesPath):
         L.close()
         return szSavePath
 
-# 处理所有.formatted.jx3dat文件
+# 处理所有.formatted.jx3dat文件，打包不用，测试用
 def setAllfiles():
     aFiles = []
     cwd = os.getcwd()

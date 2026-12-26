@@ -213,6 +213,27 @@ function M.isEmptyTable(var)
     end
 end
 
+-- 是否为数组
+function M.isArray(t)
+    if type(t) ~= "table" then
+        return false
+    end
+    local count = 0
+    for k in pairs(t) do
+        if type(k) ~= "number" or k <= 0 or math.floor(k) ~= k then
+            return false  -- 存在非数字键
+        end
+        count = count + 1
+    end
+    -- 必须是连续整数 1..count
+    for i = 1, count do
+        if t[i] == nil then
+            return false
+        end
+    end
+    return true
+end
+
 -- 倒序迭代器
 local ipairs_r
 do

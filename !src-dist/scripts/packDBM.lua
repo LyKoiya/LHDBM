@@ -53,6 +53,68 @@ local function tableMerge(tData)
 	return FILE
 end
 
+--- 将数组 src 追加到 dest 尾部
+local function appendArray(dest, src)
+    for _, v in ipairs(src) do
+        dest[#dest + 1] = X.clone(v)
+    end
+end
+
+--- 按规则把 B 写入 A
+--- @param A table 目标表(会被修改)
+--- @param B table 源表
+--- @return table A
+local function mergeInto(A, B)
+    for k, v in pairs(B) do
+        local av = A[k]
+
+        -- A 中不存在 → 直接存入
+        if av == nil then
+            A[k] = v
+
+        -- 双方都存在
+        else
+            local tv = type(v)
+            local ta = type(av)
+
+            if tv == "table" and ta == "table" then
+                if X.isArray(v) and X.isArray(av) then
+                    -- 都是数组 → 追加到 A 尾部
+                    appendArray(av, v)
+                else
+                    -- 字典表 → 递归合并
+                    mergeInto(av, v)
+                end
+            else
+                -- 普通类型(string/number/boolean)或类型不一致 → 替换
+                A[k] = v
+            end
+        end
+    end
+    return A
+end
+
+-- 追加数据表，若数据相同，不替换，只对数组追加
+local function tableAppend(tData)
+	for _, szType in ipairs(X.MY_TM_TYPE_LIST) do
+		if tData[szType] then
+			FILE[szType] = FILE[szType] or {}
+			for k, v in pairs(tData[szType]) do -- 数据类型
+				FILE[szType][k] = FILE[szType][k] or {}
+				for kk, vv in ipairs(v) do -- 地图ID
+					local idx = CheckSameData(FILE, szType, k, vv.dwID or vv.szContent, vv.nLevel or vv.szTarget)
+					if idx then
+						mergeInto(FILE[szType][k][idx], vv)
+					else
+						table.insert(FILE[szType][k], vv)
+					end
+				end
+			end
+		end
+	end
+	return FILE
+end
+
 -- 删重复数据表（取非重复数据）
 local function tableXor(tData)
 	for _, szType in ipairs(X.MY_TM_TYPE_LIST) do
@@ -105,6 +167,24 @@ function strMerge(szStr)
 	local tData = X.str2var(szStr)
 	if tData then
 		tableMerge(tData)
+	end
+end
+
+-- 追加合并表
+function fileAppend(szFile)
+	local tData, err = X.file2var(szFile)
+	if tData then
+		tableAppend(tData)
+	else
+		print('fileAppend fail:' .. szFile .. err)
+	end
+end
+
+-- 追加合并表字符串
+function strAppend(szStr)
+	local tData = X.str2var(szStr)
+	if tData then
+		tableAppend(tData)
 	end
 end
 
