@@ -45,7 +45,7 @@ def get_filtered_files(pick_list, extensions=None):
     dict_files = {}
     
     for item in pick_list:
-        relative_path = item['Path'].lstrip("\\")
+        relative_path = item['Path'].replace("\\", "/").lstrip("/")
         absolute_path = os.path.abspath(relative_path)
         # 文件直接存字典
         if os.path.isfile(absolute_path):
