@@ -1,94 +1,84 @@
 return {
-	CHAT = {
+	CASTING = {
 		[451] = {
-			{[20]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[20]={bCenterAlarm=true},bSearch=true,szContent="柴钗采货归来",szNote="柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=7,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束",szName="柴钗采货"}}}},bSearch=true,szContent="柴钗采货归来",szNote="MODIFY·柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=-1,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束",szName="柴钗采货"}}},
+			{[8]={bCenterAlarm=true,szVoice="DaDuan_T"},LH={szChanged="MODIFY",tOld={[9]={bCenterAlarm=true},dwID=33765,nLevel=1}},dwID=33765,nLevel=1,szNote="MODIFY·坠天震荡"},
+			{LH={szChanged="ADD"},dwID=43737,nLevel=1,szNote="ADD·沈舟客_剑·商"},
+			{[8]={bCenterAlarm=true},LH={szChanged="ADD"},dwID=43738,nLevel=1,szNote="ADD·沈舟客_剑·徵",tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=5,szName="剑·徵持续"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+			{[8]={bCenterAlarm=true,szVoice="DuoQuan_T"},LH={szChanged="ADD"},dwID=43739,nLevel=1,szNote="ADD·沈舟客_剑·角",tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=3,szName="躲圈 / 扶摇"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+			{[8]={bCenterAlarm=true,szVoice="DuoJuXing_T"},LH={szChanged="ADD"},dwID=43740,nLevel=1,szNote="ADD·沈舟客_断水流",tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=3,szName="躲矩形 / 打断"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+			{[8]={bCenterAlarm=true,szVoice="DaDuan_T"},[9]={szVoice="QuSan_T_sp3"},LH={szChanged="ADD"},dwID=43741,nLevel=1,szNote="ADD·沈舟客_明丹心",tCountdown={{key="沈舟客",nClass=8,nIcon=3787,nTime=3,szName="快打断！"},{key="沈舟客",nClass=9,nIcon=16232,nTime=3,szName="沈舟客·驱散BOSS"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+			{[8]={bCenterAlarm=true},LH={szChanged="ADD"},dwID=43742,nLevel=1,szNote="ADD·沈舟客_不愧君",tCountdown={{key="沈舟客",nClass=8,nFrame=2,nIcon=13,nTime=10,szName="全图秒杀·交爆发"}}},
 		},
 	},
-	DOODAD = {
+	CHAT = {
 		[451] = {
-			{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=30,szDisplay="寸地难展·米缸·二楼",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12639,szName="搜索米缸",szNote="寸地难展·搜索米缸"}},aFocus={{nMaxDistance=30,szDisplay="米缸·寸地难展·二楼",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12639,szName="搜索米缸",szNote="MODIFY·寸地难展·搜索米缸"},
+			{[20]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[20]={bCenterAlarm=true},bSearch=true,szContent="柴钗采货归来",szNote="柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=-1,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束",szName="柴钗采货"}}}},bSearch=true,szContent="柴钗采货归来",szNote="MODIFY·柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=-1,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束,VO:ZhuanJieDuan",szName="柴钗采货"}}},
+		},
+	},
+	DEBUFF = {
+		[451] = {
+			{LH={szChanged="ADD"},bCheckLevel=true,dwID=32662,nLevel=1,nScrutinyType=1,szNote="ADD·红绳·采货",tCountdown={{key="沈舟客",nClass=1,nFrame=6,nIcon=297,nTime=30,szName="柴钗·使用·红绳"}}},
+			{LH={szChanged="ADD"},bCheckLevel=true,dwID=32662,nLevel=2,nScrutinyType=1,szNote="ADD·红绳·采货",tCountdown={{key="沈舟客",nClass=1,nFrame=6,nIcon=135,nTime=30,szName="等待·柴钗采货·回来"},{key="沈舟客",nClass=2,nIcon=135,nTime=30,szName="首领·沈舟客·蒙尘的剑"}}},
 		},
 	},
 	NPC = {
 		[451] = {
-			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=60,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69137,nFrame=47}},aFocus={{nMaxDistance=60,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69137,nFrame=47,szNote="MODIFY·柴钗"},
-			{[3]={bCenterAlarm=false,bScreenHead=false},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142579,nFrame=47,szNote="柳无咎"}},aFocus={{nMaxDistance=6,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142579,nFrame=47,szNote="MODIFY·柳无咎"},
-			{[3]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true},aFocus={{nMaxDistance=3,szDisplay="喂嫩芽·给寒玉·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}},{nMaxDistance=0,szDisplay="喂嫩芽·给寒玉",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=108139,nFrame=47,szNote="桃心"}},aFocus={{nMaxDistance=3,szDisplay="桃心·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}},{nMaxDistance=0,szDisplay="喂嫩芽·给寒玉",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=108139,nFrame=47,szNote="MODIFY·桃心"},
-			{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=103285,nFrame=47,szNote="狰狞巨尸",tCountdown={{key="狰狞巨尸",nClass=4,nFrame=5,nIcon=13,nTime=0,szName="狰狞巨尸"}}}},aFocus={{nMaxDistance=30,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=103285,nFrame=47,szNote="MODIFY·狰狞巨尸",tCountdown={{key="狰狞巨尸",nClass=4,nFrame=5,nIcon=13,nTime=0,szName="狰狞巨尸"}}},
-			{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},dwID=103286,nFrame=47,szNote="垂钓老叟",tCountdown={{key="垂钓老叟",nClass=4,nFrame=5,nIcon=13,nTime=0,szName="垂钓老叟"}}}},aFocus={{nMaxDistance=30,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},dwID=103286,nFrame=47,szNote="MODIFY·垂钓老叟",tCountdown={{key="垂钓老叟",nClass=4,nFrame=5,nIcon=13,nTime=0,szName="垂钓老叟"}}},
-			{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=80,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=113826,nFrame=47}},aFocus={{nMaxDistance=80,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=113826,nFrame=47,szNote="MODIFY·被遗忘的唐门机甲"},
-			{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=70,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=131103,nFrame=47,szNote="怨雪"}},aFocus={{nMaxDistance=40,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=131103,nFrame=47,szNote="MODIFY·怨雪",tCountdown={{key="怨雪",nClass=4,nIcon=13,nTime=0},{key="苦怨黑雪",nClass=4,nIcon=13,nTime=0},{nClass=6,nIcon=13,nTime="0.39-,准备苦怨黑雪·扇形;"}}},
-			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69132,nFrame=47,szNote="辛杏·温泉食肆"}},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69132,nFrame=47,szNote="MODIFY·温泉食肆·辛杏"},
-			{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=6,szDisplay="宝什·温泉渔趣",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142029,nFrame=65,szNote="宝什·温泉渔趣"}},aFocus={{nMaxDistance=6,szDisplay="宝什·温泉渔趣",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142029,nFrame=65,szNote="MODIFY·温泉渔趣·宝什"},
-			{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=6,szDisplay="古丽亚·寸地难展",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=142582,nFrame=47,szNote="古丽亚·寸地难展"}},aFocus={{nMaxDistance=30,szDisplay="古丽亚·寸地难展",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=142582,nFrame=47,szNote="MODIFY·寸地难展·古丽亚"},
-			{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="古丽亚·领赠品",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,255},dwID=142342,nFrame=47,szNote="ADD·温泉渔趣·古丽亚"},
+			{LH={szChanged="ADD"},aFocus={{nMaxDistance=80}},dwID=136052,nFrame=47,szNote="ADD·",tCountdown={{key="沈舟客",nClass=4,nIcon=13,nTime=0},{key="沈舟客轴",nClass=4,nIcon=13,nTime=0},{nClass=6,nIcon=13,nTime="0.06-,准备不愧君·交爆发;0.05-,准备不愧君·交爆发;0.04-,准备不愧君·交爆发"}}},
 		},
 	},
 	TALK = {
 		[451] = {
-			{[14]={bCenterAlarm=true},LH={szChanged="REMOVE"},bReg=true,szContent="^门客(.-)提升到了第(.-)。",szNote="REMOVE·门客·{$1}·{$2}",szTarget="%"},
-			{LH={szChanged="MODIFY",tOld={szContent="小红，我要出门啦！外面太冷了你就乖乖在这里等我回来哦！",szTarget="柴钗",tCountdown={{key="柴钗采货",nClass=14,nFrame=7,nIcon=13,nRefresh=0,nTime="751,柴钗·采货剩余;760,柴钗·即将归来;856,柴钗·休息剩余;865,柴钗·休息结束",szName="柴钗"}}}},szContent="小红，我要出门啦！外面太冷了你就乖乖在这里等我回来哦！",szNote="MODIFY·",szTarget="柴钗",tCountdown={{key="柴钗采货",nClass=14,nFrame=-1,nIcon=13,nRefresh=0,nTime="751,柴钗·采货剩余;760,柴钗·即将归来;856,柴钗·休息剩余;865,柴钗·休息结束",szName="柴钗"}}},
-			{[14]={bCenterAlarm=true},LH={szChanged="ADD"},bReg=true,szContent="^门客(.-)提升到了第(%d+)级。",szNote="ADD·门客·{$1}·{$2}级",szTarget="%"},
-			{LH={szChanged="ADD"},szContent="田甜在温泉栈道找你有话说。",szNote="ADD·",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·田甜·温泉栈道"}}},
-			{LH={szChanged="ADD"},szContent="咸娴在笑语轩一楼找你有话说。",szNote="ADD·",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·咸娴·笑语轩一楼"}}},
-			{LH={szChanged="ADD"},szContent="古丽亚在烟霞灶门外的长廊找你有话说。",szNote="ADD·",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·古丽亚·烟霞灶门外"}}},
-			{LH={szChanged="ADD"},szContent="田甜在笑语轩一楼找你有话说。",szNote="ADD·",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·田甜·笑语轩一楼"}}},
-			{LH={szChanged="ADD"},bReg=true,szContent="(.-)在(.-)找你有话说。",szNote="ADD·对话·{$1}·{$2}",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·{$1}·{$2}"}}},
+			{[14]={bCenterAlarm=true},LH={szChanged="REMOVE"},bReg=true,szContent="^门客(.-)提升到了第(%d+)级。",szNote="REMOVE·门客·{$1}·{$2}级",szTarget="%"},
+			{[14]={bCenterAlarm=true},LH={szChanged="ADD"},bReg=true,szContent="^门客(.-)提升到了第(.-)。",szNote="ADD·门客·{$1}·{$2}",szTarget="%"},
+			{LH={szChanged="ADD"},szContent="钓鱼池附近似有异动，快去看看。",szNote="ADD·",tCountdown={{key="沈舟客",nClass=14,nFrame=6,nIcon=13,nTime=10,szName="沈舟客·驱散·打断·5%秒杀"}}},
 		},
 	},
 },{
 	ADD = {
+		CASTING = {
+			[451] = {
+				{LH={szChanged="ADD"},dwID=43737,nLevel=1,szNote="ADD·沈舟客_剑·商"},
+				{[8]={bCenterAlarm=true},LH={szChanged="ADD"},dwID=43738,nLevel=1,szNote="ADD·沈舟客_剑·徵",tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=5,szName="剑·徵持续"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+				{[8]={bCenterAlarm=true,szVoice="DuoQuan_T"},LH={szChanged="ADD"},dwID=43739,nLevel=1,szNote="ADD·沈舟客_剑·角",tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=3,szName="躲圈 / 扶摇"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+				{[8]={bCenterAlarm=true,szVoice="DuoJuXing_T"},LH={szChanged="ADD"},dwID=43740,nLevel=1,szNote="ADD·沈舟客_断水流",tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=3,szName="躲矩形 / 打断"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+				{[8]={bCenterAlarm=true,szVoice="DaDuan_T"},[9]={szVoice="QuSan_T_sp3"},LH={szChanged="ADD"},dwID=43741,nLevel=1,szNote="ADD·沈舟客_明丹心",tCountdown={{key="沈舟客",nClass=8,nIcon=3787,nTime=3,szName="快打断！"},{key="沈舟客",nClass=9,nIcon=16232,nTime=3,szName="沈舟客·驱散BOSS"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+				{[8]={bCenterAlarm=true},LH={szChanged="ADD"},dwID=43742,nLevel=1,szNote="ADD·沈舟客_不愧君",tCountdown={{key="沈舟客",nClass=8,nFrame=2,nIcon=13,nTime=10,szName="全图秒杀·交爆发"}}},
+			},
+		},
+		DEBUFF = {
+			[451] = {
+				{LH={szChanged="ADD"},bCheckLevel=true,dwID=32662,nLevel=1,nScrutinyType=1,szNote="ADD·红绳·采货",tCountdown={{key="沈舟客",nClass=1,nFrame=6,nIcon=297,nTime=30,szName="柴钗·使用·红绳"}}},
+				{LH={szChanged="ADD"},bCheckLevel=true,dwID=32662,nLevel=2,nScrutinyType=1,szNote="ADD·红绳·采货",tCountdown={{key="沈舟客",nClass=1,nFrame=6,nIcon=135,nTime=30,szName="等待·柴钗采货·回来"},{key="沈舟客",nClass=2,nIcon=135,nTime=30,szName="首领·沈舟客·蒙尘的剑"}}},
+			},
+		},
 		NPC = {
 			[451] = {
-				{[3]={bScreenHead=true},LH={szChanged="ADD"},aFocus={{nMaxDistance=6,szDisplay="古丽亚·领赠品",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,255},dwID=142342,nFrame=47,szNote="ADD·温泉渔趣·古丽亚"},
+				{LH={szChanged="ADD"},aFocus={{nMaxDistance=80}},dwID=136052,nFrame=47,szNote="ADD·",tCountdown={{key="沈舟客",nClass=4,nIcon=13,nTime=0},{key="沈舟客轴",nClass=4,nIcon=13,nTime=0},{nClass=6,nIcon=13,nTime="0.06-,准备不愧君·交爆发;0.05-,准备不愧君·交爆发;0.04-,准备不愧君·交爆发"}}},
 			},
 		},
 		TALK = {
 			[451] = {
-				{[14]={bCenterAlarm=true},LH={szChanged="ADD"},bReg=true,szContent="^门客(.-)提升到了第(%d+)级。",szNote="ADD·门客·{$1}·{$2}级",szTarget="%"},
-				{LH={szChanged="ADD"},szContent="田甜在温泉栈道找你有话说。",szNote="ADD·",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·田甜·温泉栈道"}}},
-				{LH={szChanged="ADD"},szContent="咸娴在笑语轩一楼找你有话说。",szNote="ADD·",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·咸娴·笑语轩一楼"}}},
-				{LH={szChanged="ADD"},szContent="古丽亚在烟霞灶门外的长廊找你有话说。",szNote="ADD·",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·古丽亚·烟霞灶门外"}}},
-				{LH={szChanged="ADD"},szContent="田甜在笑语轩一楼找你有话说。",szNote="ADD·",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·田甜·笑语轩一楼"}}},
-				{LH={szChanged="ADD"},bReg=true,szContent="(.-)在(.-)找你有话说。",szNote="ADD·对话·{$1}·{$2}",tCountdown={{key="任务提示1",nClass=14,nFrame=6,nIcon=13,nTime=30,szName="对话·{$1}·{$2}"}}},
+				{[14]={bCenterAlarm=true},LH={szChanged="ADD"},bReg=true,szContent="^门客(.-)提升到了第(.-)。",szNote="ADD·门客·{$1}·{$2}",szTarget="%"},
+				{LH={szChanged="ADD"},szContent="钓鱼池附近似有异动，快去看看。",szNote="ADD·",tCountdown={{key="沈舟客",nClass=14,nFrame=6,nIcon=13,nTime=10,szName="沈舟客·驱散·打断·5%秒杀"}}},
 			},
 		},
 	},
 	MODIFY = {
+		CASTING = {
+			[451] = {
+				{[8]={bCenterAlarm=true,szVoice="DaDuan_T"},LH={szChanged="MODIFY",tOld={[9]={bCenterAlarm=true},dwID=33765,nLevel=1}},dwID=33765,nLevel=1,szNote="MODIFY·坠天震荡"},
+			},
+		},
 		CHAT = {
 			[451] = {
-				{[20]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[20]={bCenterAlarm=true},bSearch=true,szContent="柴钗采货归来",szNote="柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=7,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束",szName="柴钗采货"}}}},bSearch=true,szContent="柴钗采货归来",szNote="MODIFY·柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=-1,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束",szName="柴钗采货"}}},
-			},
-		},
-		DOODAD = {
-			[451] = {
-				{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=30,szDisplay="寸地难展·米缸·二楼",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12639,szName="搜索米缸",szNote="寸地难展·搜索米缸"}},aFocus={{nMaxDistance=30,szDisplay="米缸·寸地难展·二楼",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=12639,szName="搜索米缸",szNote="MODIFY·寸地难展·搜索米缸"},
-			},
-		},
-		NPC = {
-			[451] = {
-				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=60,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69137,nFrame=47}},aFocus={{nMaxDistance=60,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69137,nFrame=47,szNote="MODIFY·柴钗"},
-				{[3]={bCenterAlarm=false,bScreenHead=false},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true,bScreenHead=true},aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142579,nFrame=47,szNote="柳无咎"}},aFocus={{nMaxDistance=6,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142579,nFrame=47,szNote="MODIFY·柳无咎"},
-				{[3]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[3]={bCenterAlarm=true},aFocus={{nMaxDistance=3,szDisplay="喂嫩芽·给寒玉·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}},{nMaxDistance=0,szDisplay="喂嫩芽·给寒玉",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=108139,nFrame=47,szNote="桃心"}},aFocus={{nMaxDistance=3,szDisplay="桃心·交互",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}},{nMaxDistance=0,szDisplay="喂嫩芽·给寒玉",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=108139,nFrame=47,szNote="MODIFY·桃心"},
-				{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=103285,nFrame=47,szNote="狰狞巨尸",tCountdown={{key="狰狞巨尸",nClass=4,nFrame=5,nIcon=13,nTime=0,szName="狰狞巨尸"}}}},aFocus={{nMaxDistance=30,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=103285,nFrame=47,szNote="MODIFY·狰狞巨尸",tCountdown={{key="狰狞巨尸",nClass=4,nFrame=5,nIcon=13,nTime=0,szName="狰狞巨尸"}}},
-				{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=0,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},dwID=103286,nFrame=47,szNote="垂钓老叟",tCountdown={{key="垂钓老叟",nClass=4,nFrame=5,nIcon=13,nTime=0,szName="垂钓老叟"}}}},aFocus={{nMaxDistance=30,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=false,bAlly=false,bEnemy=true}}},dwID=103286,nFrame=47,szNote="MODIFY·垂钓老叟",tCountdown={{key="垂钓老叟",nClass=4,nFrame=5,nIcon=13,nTime=0,szName="垂钓老叟"}}},
-				{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=80,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=113826,nFrame=47}},aFocus={{nMaxDistance=80,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=113826,nFrame=47,szNote="MODIFY·被遗忘的唐门机甲"},
-				{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=70,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=131103,nFrame=47,szNote="怨雪"}},aFocus={{nMaxDistance=40,tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=131103,nFrame=47,szNote="MODIFY·怨雪",tCountdown={{key="怨雪",nClass=4,nIcon=13,nTime=0},{key="苦怨黑雪",nClass=4,nIcon=13,nTime=0},{nClass=6,nIcon=13,nTime="0.39-,准备苦怨黑雪·扇形;"}}},
-				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69132,nFrame=47,szNote="辛杏·温泉食肆"}},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=69132,nFrame=47,szNote="MODIFY·温泉食肆·辛杏"},
-				{[3]={bScreenHead=true},LH={szChanged="MODIFY",tOld={[3]={bScreenHead=true},aFocus={{nMaxDistance=6,szDisplay="宝什·温泉渔趣",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142029,nFrame=65,szNote="宝什·温泉渔趣"}},aFocus={{nMaxDistance=6,szDisplay="宝什·温泉渔趣",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},col={0,255,0},dwID=142029,nFrame=65,szNote="MODIFY·温泉渔趣·宝什"},
-				{LH={szChanged="MODIFY",tOld={aFocus={{nMaxDistance=6,szDisplay="古丽亚·寸地难展",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=142582,nFrame=47,szNote="古丽亚·寸地难展"}},aFocus={{nMaxDistance=30,szDisplay="古丽亚·寸地难展",tLife={bEnable=false,nValue=0,szOperator=">"},tRelation={bAll=true,bAlly=false,bEnemy=false}}},dwID=142582,nFrame=47,szNote="MODIFY·寸地难展·古丽亚"},
-			},
-		},
-		TALK = {
-			[451] = {
-				{LH={szChanged="MODIFY",tOld={szContent="小红，我要出门啦！外面太冷了你就乖乖在这里等我回来哦！",szTarget="柴钗",tCountdown={{key="柴钗采货",nClass=14,nFrame=7,nIcon=13,nRefresh=0,nTime="751,柴钗·采货剩余;760,柴钗·即将归来;856,柴钗·休息剩余;865,柴钗·休息结束",szName="柴钗"}}}},szContent="小红，我要出门啦！外面太冷了你就乖乖在这里等我回来哦！",szNote="MODIFY·",szTarget="柴钗",tCountdown={{key="柴钗采货",nClass=14,nFrame=-1,nIcon=13,nRefresh=0,nTime="751,柴钗·采货剩余;760,柴钗·即将归来;856,柴钗·休息剩余;865,柴钗·休息结束",szName="柴钗"}}},
+				{[20]={bCenterAlarm=true},LH={szChanged="MODIFY",tOld={[20]={bCenterAlarm=true},bSearch=true,szContent="柴钗采货归来",szNote="柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=-1,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束",szName="柴钗采货"}}}},bSearch=true,szContent="柴钗采货归来",szNote="MODIFY·柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=-1,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束,VO:ZhuanJieDuan",szName="柴钗采货"}}},
 			},
 		},
 	},
 	REMOVE = {
 		TALK = {
 			[451] = {
-				{[14]={bCenterAlarm=true},LH={szChanged="REMOVE"},bReg=true,szContent="^门客(.-)提升到了第(.-)。",szNote="REMOVE·门客·{$1}·{$2}",szTarget="%"},
+				{[14]={bCenterAlarm=true},LH={szChanged="REMOVE"},bReg=true,szContent="^门客(.-)提升到了第(%d+)级。",szNote="REMOVE·门客·{$1}·{$2}级",szTarget="%"},
 			},
 		},
 	},
