@@ -1,0 +1,24 @@
+root = true
+
+# Note: The data file encodings in this repository are not uniform (GBK for zhcn, and UTF-8 for zhtw, md, py, and yml),
+# Encoding is controlled by files.encoding and encoding-guard.patternMap in LHDBM.code-workspace,
+# Do not declare charset in editorconfig, otherwise it will conflict with encoding-guard.
+
+[*]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+end_of_line = crlf
+insert_final_newline = true
+trim_trailing_whitespace = false
+
+[*.{py,md,yml,yaml,json,code-workspace}]
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.{yml,yaml}]
+indent_size = 2

@@ -1,3 +1,13 @@
+# Python
 *.pyc
+__pycache__/
+
+# Temporary product of tool
 *.test
 *.temp
+
+# Editor and system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
