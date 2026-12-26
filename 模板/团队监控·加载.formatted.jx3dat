@@ -1,0 +1,27 @@
+return {
+	BUFF = {},
+	CASTING = {},
+	CHAT = {
+		[-19] = {
+			{szContent="[团队监控]数据加载成功",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+		},
+		[-3] = {
+			{szContent="[团队监控]数据加载成功",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+		},
+		[-1] = {
+			{szContent="[团队监控]数据加载成功",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+		},
+	},
+	DEBUFF = {},
+	DOODAD = {},
+	NPC = {},
+	TALK = {},
+	__meta = {
+		nTimeStamp = 1798302996,
+		szAuthor = "荷花鲤",
+		szCustomVoicePacketUUID = "5b59a5b3-cc6f-4234-ac68-48518f64c3d6",
+		szEdition = "zhcn_hd",
+		szOfficialVoicePacketUUID = "4727e3b7-bfbc-4946-bf70-e9459d95b566",
+		szServer = "唯我独尊",
+	},
+}

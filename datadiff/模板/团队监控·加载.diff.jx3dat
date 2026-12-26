@@ -1,0 +1,27 @@
+return {
+	CHAT = {
+		[-19] = {
+			{LH={szChanged="ADD"},szContent="[团队监控]数据加载成功",szNote="ADD·",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+		},
+		[-3] = {
+			{LH={szChanged="ADD"},szContent="[团队监控]数据加载成功",szNote="ADD·",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+		},
+		[-1] = {
+			{LH={szChanged="ADD"},szContent="[团队监控]数据加载成功",szNote="ADD·",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+		},
+	},
+},{
+	ADD = {
+		CHAT = {
+			[-19] = {
+				{LH={szChanged="ADD"},szContent="[团队监控]数据加载成功",szNote="ADD·",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+			},
+			[-3] = {
+				{LH={szChanged="ADD"},szContent="[团队监控]数据加载成功",szNote="ADD·",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+			},
+			[-1] = {
+				{LH={szChanged="ADD"},szContent="[团队监控]数据加载成功",szNote="ADD·",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
+			},
+		},
+	},
+}

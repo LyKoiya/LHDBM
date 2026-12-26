@@ -1,0 +1,25 @@
+return {
+	CHAT = {
+		[-3] = {
+			{LH={szChanged="MODIFY",tOld={bSearch=true,szContent="[团队监控]数据加载成功",tCountdown={{key="打断监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="打断监控"},{key="无威胁监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="无威胁监控"},{key="驱散监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="驱散监控"},{key="玩家驱友技能",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="玩家驱友技能"},{key="减伤监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="减伤监控"},{key="化解监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="化解监控"},{key="阵营活动",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="阵营活动"},{key="通用事件",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="通用事件"},{key="订阅提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示1"},{key="订阅提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示2"},{key="订阅提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示3"}}}},bSearch=true,szContent="[团队监控]数据加载成功",szNote="MODIFY·",tCountdown={{key="打断监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="打断监控"},{key="无威胁监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="无威胁监控"},{key="驱散监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="驱散监控"},{key="玩家驱友技能",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="玩家驱友技能"},{key="减伤监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="减伤监控"},{key="化解监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="化解监控"},{key="阵营活动",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="阵营活动"},{key="通用事件",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="通用事件"}}},
+		},
+		[-1] = {
+			{LH={szChanged="REMOVE"},bSearch=false,szContent="[团队监控]数据加载成功",szNote="REMOVE·",tCountdown={{key="订阅提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示1"},{key="订阅提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示2"},{key="订阅提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示3"}}},
+		},
+	},
+},{
+	MODIFY = {
+		CHAT = {
+			[-3] = {
+				{LH={szChanged="MODIFY",tOld={bSearch=true,szContent="[团队监控]数据加载成功",tCountdown={{key="打断监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="打断监控"},{key="无威胁监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="无威胁监控"},{key="驱散监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="驱散监控"},{key="玩家驱友技能",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="玩家驱友技能"},{key="减伤监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="减伤监控"},{key="化解监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="化解监控"},{key="阵营活动",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="阵营活动"},{key="通用事件",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="通用事件"},{key="订阅提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示1"},{key="订阅提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示2"},{key="订阅提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示3"}}}},bSearch=true,szContent="[团队监控]数据加载成功",szNote="MODIFY·",tCountdown={{key="打断监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="打断监控"},{key="无威胁监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="无威胁监控"},{key="驱散监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="驱散监控"},{key="玩家驱友技能",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="玩家驱友技能"},{key="减伤监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="减伤监控"},{key="化解监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="化解监控"},{key="阵营活动",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="阵营活动"},{key="通用事件",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="通用事件"}}},
+			},
+		},
+	},
+	REMOVE = {
+		CHAT = {
+			[-1] = {
+				{LH={szChanged="REMOVE"},bSearch=false,szContent="[团队监控]数据加载成功",szNote="REMOVE·",tCountdown={{key="订阅提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示1"},{key="订阅提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示2"},{key="订阅提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示3"}}},
+			},
+		},
+	},
+}

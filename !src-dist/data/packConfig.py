@@ -221,5 +221,10 @@ packList = [
         "Path": "\\模板\\团队监控·杂项.formatted.jx3dat",
         "Method": "Merge",
         "Checked": True
+    },
+    {
+        "Path": "\\模板\\团队监控·加载.formatted.jx3dat",
+        "Method": "Append",
+        "Checked": True
     }
 ]
