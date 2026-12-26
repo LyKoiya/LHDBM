@@ -2255,6 +2255,12 @@ return {
 			{col={0,255,0},dwID=21945,nLevel=1,tCountdown={{key="恢复",nClass=9,nFrame=6,nIcon=1483,nRefresh=1,nTime="5,正在恢复;30,恢复·CD;32,恢复·就绪",szName="恢复"}}},
 		},
 		[451] = {
+			{[8]={bCenterAlarm=true},dwID=43742,nLevel=1,tCountdown={{key="沈舟客",nClass=8,nFrame=2,nIcon=13,nTime=10,szName="全图秒杀·交爆发"}}},
+			{[8]={bCenterAlarm=true,szVoice="DaDuan_T"},[9]={szVoice="QuSan_T_sp3"},dwID=43741,nLevel=1,tCountdown={{key="沈舟客",nClass=8,nIcon=3787,nTime=3,szName="快打断！"},{key="沈舟客",nClass=9,nIcon=16232,nTime=3,szName="沈舟客·驱散BOSS"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+			{[8]={bCenterAlarm=true,szVoice="DuoJuXing_T"},dwID=43740,nLevel=1,tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=3,szName="躲矩形 / 打断"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+			{[8]={bCenterAlarm=true,szVoice="DuoQuan_T"},dwID=43739,nLevel=1,tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=3,szName="躲圈 / 扶摇"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+			{[8]={bCenterAlarm=true},dwID=43738,nLevel=1,tCountdown={{key="沈舟客",nClass=8,nIcon=13,nTime=5,szName="剑·徵持续"},{key="沈舟客轴",nClass=8,nFrame=7,nIcon=13,nTime=10,szName="沈舟客·随机技能"}}},
+			{dwID=43737,nLevel=1},
 			{[8]={bCenterAlarm=true,szVoice="DuoMianXiang_T"},dwID=39534,nLevel=1,tCountdown={{key="怨雪",nClass=8,nIcon=13,nTime=8.1,szName="怨雪引·扶摇"},{key="苦怨黑雪",nClass=8,nFrame=7,nIcon=13,nTime=34.9,szName="苦怨黑雪·扇形"}}},
 			{[8]={bCenterAlarm=true,szVoice="LianXuDuoQuan_P"},dwID=39533,nLevel=1,tCountdown={{key="怨雪",nClass=8,nIcon=13,nTime=21,szName="怨雪引·扶摇"}}},
 			{[8]={bCenterAlarm=true,szVoice="DuoQuan_T"},dwID=39531,nLevel=1,tCountdown={{key="怨雪",nClass=8,nIcon=13,nTime=8.1,szName="连冰刺·连续躲圈"}}},
@@ -2268,7 +2274,7 @@ return {
 			{[8]={bCenterAlarm=true},dwID=33789,nLevel=1,tCountdown={{key="雪狼",nClass=9,nFrame=5,nIcon=13,nRefresh=0,nTime="21,威吓 / 暴风雪;42,威吓 / 暴风雪",szName="雪狼"}}},
 			{[8]={bCenterAlarm=true},dwID=33788,nLevel=1,tCountdown={{key="雪狼",nClass=9,nFrame=5,nIcon=13,nRefresh=0,nTime="21,威吓 / 暴风雪;42,威吓 / 暴风雪",szName="雪狼"}}},
 			{[9]={bCenterAlarm=true},dwID=33766,nLevel=1},
-			{[9]={bCenterAlarm=true},dwID=33765,nLevel=1},
+			{[8]={bCenterAlarm=true,szVoice="DaDuan_T"},dwID=33765,nLevel=1},
 			{[9]={bCenterAlarm=true},dwID=30038,nLevel=1},
 			{[8]={bCenterAlarm=true},dwID=30033,nLevel=1},
 			{[8]={bCenterAlarm=true},[9]={bCenterAlarm=true},dwID=26174,nLevel=1},
@@ -2468,7 +2474,7 @@ return {
 			{szContent="^【(.*)】据点大旗(.*)重置回初始位置！\n",szNote="防止冲突"},
 		},
 		[-19] = {
-			{bSearch=true,szContent="[团队监控]数据加载成功",szNote="关闭刷马等计时条",tCountdown={{key="诛恶事件",nClass=20,nIcon=13,nRefresh=7200,nTime=-1,szName="诛恶事件"},{key="通用事件",nClass=20,nIcon=13,nRefresh=7200,nTime=-1,szName="通用事件"},{key="金水镇",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="金水镇"},{key="巴陵县",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="巴陵县"},{key="龙门荒漠",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="龙门荒漠"},{key="南屏山",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="南屏山"},{key="昆仑",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="昆仑"},{key="白龙口",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="白龙口"},{key="无量山",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="无量山"},{key="黑龙沼",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="黑龙沼"},{key="阴山大草原",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="阴山大草原"},{key="黑戈壁",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="黑戈壁"},{key="鲲鹏岛",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="鲲鹏岛"},{key="大攻防·奇袭场",nClass=20,nIcon=2402,nRefresh=999999,nTime=-1,szName="大攻防·奇袭场"},{key="浩气·速战速决",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="浩气·速战速决"},{key="恶人·速战速决",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="恶人·速战速决"},{key="订阅提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示1"},{key="订阅提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示2"},{key="订阅提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示3"}}},
+			{bSearch=true,szContent="[团队监控]数据加载成功",szNote="关闭刷马等计时条",tCountdown={{key="诛恶事件",nClass=20,nIcon=13,nRefresh=7200,nTime=-1,szName="诛恶事件"},{key="通用事件",nClass=20,nIcon=13,nRefresh=7200,nTime=-1,szName="通用事件"},{key="金水镇",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="金水镇"},{key="巴陵县",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="巴陵县"},{key="龙门荒漠",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="龙门荒漠"},{key="南屏山",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="南屏山"},{key="昆仑",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="昆仑"},{key="白龙口",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="白龙口"},{key="无量山",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="无量山"},{key="黑龙沼",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="黑龙沼"},{key="阴山大草原",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="阴山大草原"},{key="黑戈壁",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="黑戈壁"},{key="鲲鹏岛",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="鲲鹏岛"},{key="大攻防·奇袭场",nClass=20,nIcon=2402,nRefresh=999999,nTime=-1,szName="大攻防·奇袭场"},{key="浩气·速战速决",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="浩气·速战速决"},{key="恶人·速战速决",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="恶人·速战速决"},{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
 			{col={255,255,100},szContent="驿马快报！本周浩气盟和恶人谷最终战为平手，未分胜负！\n",szNote="阵营事件·本周战平",tCountdown={{key="阵营活动",nClass=20,nFrame=0,nIcon=13354,nTime=60,szName="阵营事件·本周战平"}}},
 			{col={255,100,100},szContent="本周恶人谷略胜一筹，赢得了阵营胜利！所有参与击退敌对首领十次以上的恶人谷侠士下周一七时以后均可获得【血踪万里】称号！另外为了庆祝本周的胜利，恶人谷首领特请来舞狮队在长安、洛阳、扬州庆祝，感兴趣的侠士可以前往一观。\n",szNote="恶人谷·本周胜利",tCountdown={{key="阵营活动",nClass=20,nFrame=3,nIcon=3445,nTime=60,szName="恶人谷·本周胜利"}}},
 			{col={100,100,255},szContent="本周浩气盟略胜一筹，赢得了阵营胜利！所有参与击退敌对首领十次以上的浩气盟侠士下周一七时以后均可获得【血踪万里】称号！另外为了庆祝本周的胜利，浩气盟首领特请来舞狮队在长安、洛阳、扬州庆祝，感兴趣的侠士可以前往一观。\n",szNote="浩气盟·本周胜利",tCountdown={{key="阵营活动",nClass=20,nFrame=7,nIcon=3444,nTime=60,szName="浩气盟·本周胜利"}}},
@@ -2579,7 +2585,7 @@ return {
 			{bReg=true,szContent="^诛恶事件触发！(.*)众侠士可前往【(.*)】一探究竟。\n",tCountdown={{key="诛恶事件",nClass=20,nFrame=6,nIcon=334,nTime=10,szName="诛恶事件·{$2}"}}},
 		},
 		[-3] = {
-			{bSearch=true,szContent="[团队监控]数据加载成功",tCountdown={{key="打断监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="打断监控"},{key="无威胁监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="无威胁监控"},{key="驱散监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="驱散监控"},{key="玩家驱友技能",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="玩家驱友技能"},{key="减伤监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="减伤监控"},{key="化解监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="化解监控"},{key="阵营活动",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="阵营活动"},{key="通用事件",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="通用事件"},{key="订阅提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示1"},{key="订阅提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示2"},{key="订阅提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示3"}}},
+			{bSearch=true,szContent="[团队监控]数据加载成功",tCountdown={{key="打断监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="打断监控"},{key="无威胁监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="无威胁监控"},{key="驱散监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="驱散监控"},{key="玩家驱友技能",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="玩家驱友技能"},{key="减伤监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="减伤监控"},{key="化解监控",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="化解监控"},{key="阵营活动",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="阵营活动"},{key="通用事件",nClass=20,nFrame=-1,nIcon=13,nRefresh=99999,nTime=-1,szName="通用事件"},{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
 			{szContent="[剑心插件]已重置团队技能监控CD。\n",tCountdown={{key="KEY·左旋右转",nClass=20,nIcon=904,nRefresh=121,nTime=-1,szName="KEY·左旋右转"},{key="KEY·飘黄",nClass=20,nIcon=15692,nRefresh=80,nTime=-1,szName="KEY·飘黄"},{key="侠客重伤",nClass=20,nFrame=-1,nIcon=13,nRefresh=3600,nTime=-1,szName="侠客重伤"}}},
 			{col={100,100,255},szContent="阵营攻防排队正式开始，同时清空此前所有排队队列，尚未排队的侠士们速速前往浩气盟地图参与排队，亦可与主城战场的冷倪之、冷允之对话进行排队。\n",szNote="阵营攻防·开始排队",tCountdown={{key="大攻防·主战场",nClass=20,nFrame=7,nIcon=5815,nRefresh=1,nTime="1,阵营攻防·开始排队·浩气盟;10,阵营攻防·开始排队·浩气盟",szName="主战场·浩气盟"}}},
 			{col={255,100,100},szContent="阵营攻防排队正式开始，同时清空此前所有排队队列，尚未排队的侠士们速速前往恶人谷地图参与排队，亦可与主城战场的冷倪之、冷允之对话进行排队。\n",szNote="阵营攻防·开始排队",tCountdown={{key="大攻防·主战场",nClass=20,nFrame=3,nIcon=5815,nRefresh=1,nTime="1,阵营攻防·开始排队·恶人谷;10,阵营攻防·开始排队·恶人谷",szName="主战场·恶人谷"}}},
@@ -2661,11 +2667,11 @@ return {
 			{bSearch=true,szContent="你已进入地图",tCountdown={{key="浪客笺",nClass=20,nIcon=13,nTime=0,szName="浪客笺"},{key="金水镇",nClass=20,nIcon=13,nTime=-2,szName="金水镇"},{key="巴陵县",nClass=20,nIcon=13,nTime=-2,szName="巴陵县"},{key="龙门荒漠",nClass=20,nIcon=13,nTime=-2,szName="龙门荒漠"},{key="南屏山",nClass=20,nIcon=13,nTime=-2,szName="南屏山"},{key="昆仑",nClass=20,nIcon=13,nTime=-2,szName="昆仑"},{key="白龙口",nClass=20,nIcon=13,nTime=-2,szName="白龙口"},{key="无量山",nClass=20,nIcon=13,nTime=-2,szName="无量山"},{key="黑龙沼",nClass=20,nIcon=13,nTime=-2,szName="黑龙沼"},{key="阴山大草原",nClass=20,nIcon=13,nTime=-2,szName="阴山大草原"},{key="黑戈壁",nClass=20,nIcon=13,nTime=-2,szName="黑戈壁"},{key="鲲鹏岛",nClass=20,nIcon=13,nTime=-2,szName="鲲鹏岛"},{key="骑御·调息",nClass=20,nFrame=-1,nIcon=13,nRefresh=5,nTime=-1,szName="骑御·调息"},{key="炊事",nClass=20,nIcon=13,nRefresh=5,nTime=-1,szName="炊事"},{key="创意食品",nClass=20,nFrame=-1,nIcon=13,nRefresh=5,nTime=-1,szName="创意食品"},{bHold=true,key="每日茶饼",nClass=20,nFrame=6,nIcon=4434,nRefresh=99999,nTime=20,szName="记得领茶饼"},{key="诛恶事件",nClass=20,nIcon=13,nTime=-2,szName="诛恶事件"},{key="阵营活动",nClass=20,nIcon=13,nTime=-2,szName="阵营活动"},{key="通用事件",nClass=20,nIcon=13,nTime=-2,szName="通用事件"},{key="减伤监控",nClass=20,nIcon=13,nTime=-2,szName="减伤监控"}}},
 		},
 		[-1] = {
+			{szContent="[团队监控]数据加载成功",tCountdown={{key="过图提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="过图提示1"},{key="过图提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="过图提示2"},{key="过图提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="过图提示3"}}},
 			{bReg=true,col={255,255,100},szContent="[你邀请的]*([向对方该玩家加入谢绝]-)[了]*\"(.-)\"[的]*([已经在其他的房间队伍中人数满发送出谢绝了你组邀请不线存是长]+)[，。]+",tCountdown={{key="社交",nClass=20,nFrame=6,nIcon=2116,nTime=2,szName="{$1}【{$2}】{$3}"}}},
 			{bReg=true,col={255,255,100},szContent="[%[帮会%]]*([邀请]-)%[(.-)%]([从婉拒发出的邀请你加入退出被移除踢了本已经在一个帮会中好友敌对列表不再是黑名单成将]+)[^%d团队/\\][，。]+",tCountdown={{key="{$2}",nClass=20,nFrame=2,nIcon=2116,nTime=2,szName="{$1}【{$2}】{$3}"},{key="客服网页",nClass=20,nFrame=2,nIcon=13,nTime=-1,szName="客服网页"}}},
 			{bSearch=true,szContent="[茗伊插件]欢迎{$me}使用茗伊插件集",tCountdown={{bHold=true,key="每日茶饼",nClass=20,nFrame=6,nIcon=4434,nTime=30,szName="记得领茶饼"},{key="奇遇提示",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="奇遇提示"},{key="阵营模式",nClass=20,nIcon=13,nRefresh=300,nTime=-2,szName="阵营模式"},{key="破阵点将·一·常驻",nClass=20,nIcon=7674,nRefresh=5,nTime=-2,szName="破阵点将·一·常驻"},{key="破阵点将·二·常驻",nClass=20,nIcon=7676,nRefresh=5,nTime=-2,szName="破阵点将·二·常驻"}}},
 			{szContent="[剑心插件]欢迎侠士使用剑心插件集。\n",tCountdown={{key="奇遇提示",nClass=20,nIcon=13,nRefresh=99999,nTime=-1,szName="奇遇提示"}}},
-			{szContent="[团队监控]数据加载成功",tCountdown={{key="订阅提示1",nClass=-1,nFrame=5,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示1"},{key="订阅提示2",nClass=-1,nFrame=6,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示2"},{key="订阅提示3",nClass=-1,nFrame=7,nIcon=13,nRefresh=2,nTime=15,szName="订阅提示3"}}},
 			{szContent="司徒一一的机甲巨豕出现啦，它威力无比，将破坏赏花大会的菊花花圃，侠士们速去成都将它赶跑！\n",tCountdown={{key="通用事件",nClass=20,nFrame=6,nIcon=88,nTime=20,szName="成都·机甲巨豕"}}},
 			{szContent="司徒一一的机甲巨豕出现啦，它威力无比，将破坏赏花大会的菊花花圃，侠士们速去扬州将它赶跑！\n",tCountdown={{key="通用事件",nClass=20,nFrame=6,nIcon=88,nTime=20,szName="扬州·机甲巨豕"}}},
 			{szContent="花盆内的植物已经可以收获，但包裹内的果实已经达到上限，请先消耗掉部分再行收获。\n",tCountdown={{key="种植事件1",nClass=20,nFrame=3,nIcon=2580,nTime=10,szName="包裹内果实已上限"}}},
@@ -3315,7 +3321,7 @@ return {
 			{szContent="你已接受了[沧澜饮茶·江湖秘闻]。\n",tCountdown={{key="茶馆提示",nClass=20,nFrame=5,nIcon=13,nTime=15,szName="选项1帮会+选项4门派合并为正确答案"}}},
 		},
 		[451] = {
-			{[20]={bCenterAlarm=true},bSearch=true,szContent="柴钗采货归来",szNote="柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=-1,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束",szName="柴钗采货"}}},
+			{[20]={bCenterAlarm=true},bSearch=true,szContent="柴钗采货归来",szNote="柴钗·采货归来",tCountdown={{key="柴钗采货",nClass=20,nFrame=-1,nIcon=13,nRefresh=0,nTime="10,柴钗·采货归来;105,柴钗·休息剩余;115,柴钗·休息结束,VO:ZhuanJieDuan",szName="柴钗采货"}}},
 			{szContent="柳无咎成为山庄门客。\n",szNote="门客·霸刀·柳无咎",tCountdown={{key="门客·柳无咎",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
 			{szContent="闻苗成为山庄门客。\n",szNote="门客·丐帮·闻苗",tCountdown={{key="门客·闻苗",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="丐帮·闻苗·输出·外功"}}},
 			{szContent="段树成为山庄门客。\n",szNote="门客·段氏·段树",tCountdown={{key="门客·段树",nClass=20,nFrame=6,nIcon=13,nTime=10,szName="段氏·段树·输出·混元"}}},
@@ -5116,6 +5122,8 @@ return {
 		},
 		[451] = {
 			{{bBuffList=true,bTeamPanel=true},col={255,255,0},dwID=36261,nLevel=1,nScrutinyType=2},
+			{bCheckLevel=true,dwID=32662,nLevel=2,nScrutinyType=1,tCountdown={{key="沈舟客",nClass=1,nFrame=6,nIcon=135,nTime=30,szName="等待·柴钗采货·回来"},{key="沈舟客",nClass=2,nIcon=135,nTime=30,szName="首领·沈舟客·蒙尘的剑"}}},
+			{bCheckLevel=true,dwID=32662,nLevel=1,nScrutinyType=1,tCountdown={{key="沈舟客",nClass=1,nFrame=6,nIcon=297,nTime=30,szName="柴钗·使用·红绳"}}},
 			{{bBuffList=true,bScreenHead=true,bTeamPanel=true},aCataclysmBuff={{nColAlpha=255,szReminder="倒"}},col={255,255,0},dwID=994,nLevel=1},
 			{{bBuffList=true,bFullScreen=true,bPartyBuffList=true,bScreenHead=true,bTeamPanel=true},aCataclysmBuff={{bCaution=true,bScreenHead=true,col="#FF32FFFF",colScreenHead="#FF32FF",nColAlpha=255,nPriority=2,szReminder="连"}},col={255,50,255},dwID=29881,nLevel=1},
 			{{bBuffList=true,bScreenHead=true,bTeamPanel=true},aCataclysmBuff={{bScreenHead=true,col="#FF3232FF",colScreenHead="#FF3232",nColAlpha=255,nPriority=8,szReminder="郁"}},col={255,50,50},dwID=29880,nLevel=1},
@@ -8864,6 +8872,7 @@ return {
 			{aFocus={{nMaxDistance=30,szDisplay="古丽亚·寸地难展"}},dwID=142582,nFrame=47},
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=6,szDisplay="宝什·温泉渔趣"}},col={0,255,0},dwID=142029,nFrame=65},
 			{[3]={bScreenHead=true},aFocus={{nMaxDistance=6,szDisplay="辛杏·温泉食肆"}},col={0,255,0},dwID=69132,nFrame=47},
+			{aFocus={{nMaxDistance=80}},dwID=136052,nFrame=47,tCountdown={{key="沈舟客",nClass=4,nIcon=13,nTime=0},{key="沈舟客轴",nClass=4,nIcon=13,nTime=0},{nClass=6,nIcon=13,nTime="0.06-,准备不愧君·交爆发;0.05-,准备不愧君·交爆发;0.04-,准备不愧君·交爆发"}}},
 			{aFocus={{nMaxDistance=40}},dwID=131103,nFrame=47,tCountdown={{key="怨雪",nClass=4,nIcon=13,nTime=0},{key="苦怨黑雪",nClass=4,nIcon=13,nTime=0},{nClass=6,nIcon=13,nTime="0.39-,准备苦怨黑雪·扇形;"}}},
 			{aFocus={{szDisplay="传送驿道"}},dwID=113873,nFrame=47,szName="传送驿道"},
 			{[3]={bCenterAlarm=true},dwID=126847,nFrame=47,szName="雪球弹",tCountdown={{key="霜猿王",nClass=3,nFrame=5,nIcon=13,nRefresh=3,nTime=10.1,szName="冰原震击"}}},
@@ -11218,6 +11227,7 @@ return {
 			{szContent="不要高兴的太早，我还会回来的。",szTarget="鬼影夜叉丸",tCountdown={{key="通用·矿车",nClass=14,nFrame=6,nIcon=13,nRefresh=120,nTime="5,鬼影夜叉丸·已被击退;120,鬼影夜叉丸·奖励剩余",szName="通用·矿车"}}},
 		},
 		[451] = {
+			{szContent="钓鱼池附近似有异动，快去看看。",tCountdown={{key="沈舟客",nClass=14,nFrame=6,nIcon=13,nTime=10,szName="沈舟客·驱散·打断·5%秒杀"}}},
 			{bReg=true,szContent="^欢迎来到甜甜温泉山庄，本场景的存档属于(.-)，",szNote="存档属于·{$1}",szTarget="%",tCountdown={{key="绣球花",nClass=14,nFrame=6,nIcon=13,nRefresh=2,nTime=30,szName="存档属于·{$1}"},{key="郁金香",nClass=14,nFrame=7,nIcon=13,nRefresh=2,nTime=30,szName="经营手册·可操作所有面板"},{key="牵牛花",nClass=14,nFrame=5,nIcon=13,nRefresh=2,nTime=30,szName="交互咸娴·可上交所有物品"}}},
 			{[14]={bCenterAlarm=true},bReg=true,szContent="^山庄金钱%+(%d-)，今日小游戏剩余额度(%d+)",szNote="当前经营轮次·剩余上限·{$2}",tCountdown={{key="山庄金钱·0",nClass=14,nIcon=13,nRefresh=3600,nTime=-1,szName="山庄金钱·0"},{key="山庄金钱·{$2}",nClass=14,nFrame=4,nIcon=13,nRefresh=2,nTime=30,szName="小游戏·{$1} / {$2}"},{key="山庄金钱·0",nClass=14,nIcon=13,nTime=-2,szName="山庄金钱·0"},{key="山庄金钱·{$2}",nClass=14,nFrame=2,nIcon=13,nRefresh=1,nTime=30,szName="小游戏上限·经营结算后重置"}}},
 			{[14]={bCenterAlarm=true},bReg=true,szContent="本日营业额和钱减少了(%d+)。",szNote="营业额减少·{$1}",szTarget="%",tCountdown={{key="事件提示",nClass=14,nFrame=1,nIcon=13,nTime=10,szName="未做事件·营业减少·{$1}"}}},
@@ -11241,7 +11251,7 @@ return {
 			{szContent="小红，我要出门啦！外面太冷了你就乖乖在这里等我回来哦！",szTarget="柴钗",tCountdown={{key="柴钗采货",nClass=14,nFrame=-1,nIcon=13,nRefresh=0,nTime="751,柴钗·采货剩余;760,柴钗·即将归来;856,柴钗·休息剩余;865,柴钗·休息结束",szName="柴钗"}}},
 			{[14]={bCenterAlarm=true},szContent="在下先行撤退！",szNote="门客·{$sender}·撤退",szTarget="%",tCountdown={{key="门客·{$sender}",nClass=14,nFrame=1,nIcon=13,nRefresh=1,nTime=2,szName="门客·{$sender}·撤退"}}},
 			{[14]={bCenterAlarm=true},bReg=true,szContent="^门客(.-)身负重伤，不能再战，先行撤退",szNote="门客·{$1}·重伤",tCountdown={{key="门客·{$1}",nClass=14,nFrame=1,nIcon=13,nRefresh=1,nTime=2,szName="门客·{$1}·重伤"}}},
-			{[14]={bCenterAlarm=true},bReg=true,szContent="^门客(.-)提升到了第(%d+)级。",szNote="门客·{$1}·{$2}级",szTarget="%"},
+			{[14]={bCenterAlarm=true},bReg=true,szContent="^门客(.-)提升到了第(.-)。",szNote="门客·{$1}·{$2}",szTarget="%"},
 			{[14]={bCenterAlarm=true},szContent="柳无咎成为山庄门客。",szNote="霸刀·柳无咎·输出·外功",szTarget="%",tCountdown={{key="门客·柳无咎",nClass=14,nFrame=6,nIcon=8424,nTime=10,szName="霸刀·柳无咎·输出·外功"}}},
 			{[14]={bCenterAlarm=true},szContent="叶方卉成为山庄门客。",szNote="藏剑·叶方卉·士气·外功",szTarget="%",tCountdown={{key="门客·叶方卉",nClass=14,nFrame=6,nIcon=7502,nTime=10,szName="藏剑·叶方卉·士气·外功"}}},
 			{[14]={bCenterAlarm=true},szContent="闻苗成为山庄门客。",szNote="丐帮·闻苗·输出·外功",szTarget="%",tCountdown={{key="门客·闻苗",nClass=14,nFrame=6,nIcon=4892,nTime=10,szName="丐帮·闻苗·输出·外功"}}},
@@ -11620,6 +11630,6 @@ return {
 		},
 	},
 	__meta = {
-		nTimeStamp = 1798273411,
+		nTimeStamp = 1798303080,
 	},
 }
