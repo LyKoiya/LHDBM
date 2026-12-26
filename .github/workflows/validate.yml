@@ -1,0 +1,45 @@
+name: Validate
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install deps
+        run: pip install -r '!src-dist/data/requirements.txt'
+
+      - name: Audit data
+        run: python '!src-dist/scripts/audit_teamdata.py' --strict
+        env:
+          PYTHONUTF8: "1"
+          PYTHONIOENCODING: utf-8
+
+      - name: Show report on failure
+        if: failure()
+        run: type '!src-dist\.test\audit_report.txt'
+        shell: cmd
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-report
+          path: '!src-dist/.test/audit_report.txt'
+          if-no-files-found: ignore

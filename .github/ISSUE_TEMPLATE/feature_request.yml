@@ -1,0 +1,35 @@
+name: 新增监控
+description: 希望补充某个副本、玩法或活动的监控数据
+title: "[需求] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        新增数据需要真实的 NPC / 技能 / 气劲编号，请尽量说明数据来源。
+  - type: input
+    id: scene
+    attributes:
+      label: 场景
+      description: 副本 / 地图 / 活动名称
+      placeholder: 秘境·苍生铸世·洛阳之战
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: 想监控什么
+      description: 例如「首领读条要提示」「掉血到 50% 出倒计时条」「系统播报『xxx』时提示」
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 可用的证据
+      description: 系统黄字原文、NPC 台词、截图、jcl 回放文件名等；有原文播报最好，能直接写匹配规则
+  - type: input
+    id: source
+    attributes:
+      label: 数据来源
+      description: 客户端实测 / 录屏 / 其他作者数据交叉核对 / 暂无
